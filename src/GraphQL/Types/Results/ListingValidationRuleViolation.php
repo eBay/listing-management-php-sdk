@@ -30,13 +30,17 @@ readonly class ListingValidationRuleViolation
     ) {}
 
     /** @param array<string, mixed> $data */
-    public static function fromArray(array $data): self
+    public static function fromArray(array $data): self|StandardListingValidationRuleViolation|SubsidiaryListingViolation
     {
-        return new self(
-            violationCode: $data['violationCode'] ?? null,
-            violationDescription: $data['violationDescription'] ?? null,
-            inputPath: $data['inputPath'] ?? [],
-            additionalInformation: array_map(fn($item) => NameValuePair::fromArray($item), $data['additionalInformation'] ?? []),
-        );
+        return match ($data['__typename'] ?? null) {
+            'StandardListingValidationRuleViolation' => StandardListingValidationRuleViolation::fromArray($data),
+            'SubsidiaryListingViolation' => SubsidiaryListingViolation::fromArray($data),
+            default => new self(
+                violationCode: $data['violationCode'] ?? null,
+                violationDescription: $data['violationDescription'] ?? null,
+                inputPath: $data['inputPath'] ?? [],
+                additionalInformation: array_map(fn($item) => NameValuePair::fromArray($item), $data['additionalInformation'] ?? []),
+            ),
+        };
     }
 }

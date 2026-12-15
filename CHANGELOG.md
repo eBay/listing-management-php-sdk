@@ -1,5 +1,13 @@
 # ChangeLog
 
+## 0.4.0 (12/15/2026)
+
+**Breaking changes**
+- The following operations changed signature on `ListingGraphQLClient`:
+| Operation | Previous signature | New signature |
+| --- | --- | --- |
+| `sellerListingSearch` | `sellerListingSearch(?string accessToken, ?RequestOptions requestOptions)` | `sellerListingSearch(?SellerActiveListingSearchInput activeListingsSearchInput, ?SellerEndedListingSearchInput endedListingsSearchInput, ?SellerScheduledListingSearchInput scheduledListingsSearchInput, ?string accessToken, ?RequestOptions requestOptions)` |
+
 ## 0.3.1 (12/11/2026)
 
 ### Security

@@ -26,11 +26,23 @@ readonly class SellerListingSearchInputError
     ) {}
 
     /** @param array<string, mixed> $data */
-    public static function fromArray(array $data): self
+    public static function fromArray(array $data): self|ListingIdsExceedMaxError|MinPriceExceedsMaxPriceError|PaginationPageSizeExceedError|PaginationTotalFetchLimitExceedError|PrimaryCategoryExceedMaxError|PrimaryStoreCategoryExceedMaxError|SellerListingSearchInvalidPageCursorError|SkusExceedMaxCountError|SkusExceedMaxLengthError|StartDateAfterEndDateError
     {
-        return new self(
-            errorDescription: $data['errorDescription'] ?? null,
-            remedy: $data['remedy'] ?? null,
-        );
+        return match ($data['__typename'] ?? null) {
+            'ListingIdsExceedMaxError' => ListingIdsExceedMaxError::fromArray($data),
+            'MinPriceExceedsMaxPriceError' => MinPriceExceedsMaxPriceError::fromArray($data),
+            'PaginationPageSizeExceedError' => PaginationPageSizeExceedError::fromArray($data),
+            'PaginationTotalFetchLimitExceedError' => PaginationTotalFetchLimitExceedError::fromArray($data),
+            'PrimaryCategoryExceedMaxError' => PrimaryCategoryExceedMaxError::fromArray($data),
+            'PrimaryStoreCategoryExceedMaxError' => PrimaryStoreCategoryExceedMaxError::fromArray($data),
+            'SellerListingSearchInvalidPageCursorError' => SellerListingSearchInvalidPageCursorError::fromArray($data),
+            'SkusExceedMaxCountError' => SkusExceedMaxCountError::fromArray($data),
+            'SkusExceedMaxLengthError' => SkusExceedMaxLengthError::fromArray($data),
+            'StartDateAfterEndDateError' => StartDateAfterEndDateError::fromArray($data),
+            default => new self(
+                errorDescription: $data['errorDescription'] ?? null,
+                remedy: $data['remedy'] ?? null,
+            ),
+        };
     }
 }

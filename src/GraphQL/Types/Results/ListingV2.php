@@ -28,13 +28,17 @@ readonly class ListingV2
     ) {}
 
     /** @param array<string, mixed> $data */
-    public static function fromArray(array $data): self
+    public static function fromArray(array $data): self|SingleSkuListing|VariationListing
     {
-        return new self(
-            sellerProduct: isset($data['sellerProduct']) ? SellerProduct::fromArray($data['sellerProduct']) : null,
-            listingId: $data['listingId'] ?? null,
-            marketplace: $data['marketplace'] ?? null,
-            listingTerms: isset($data['listingTerms']) ? ListingTerms::fromArray($data['listingTerms']) : null,
-        );
+        return match ($data['__typename'] ?? null) {
+            'SingleSkuListing' => SingleSkuListing::fromArray($data),
+            'VariationListing' => VariationListing::fromArray($data),
+            default => new self(
+                sellerProduct: isset($data['sellerProduct']) ? SellerProduct::fromArray($data['sellerProduct']) : null,
+                listingId: $data['listingId'] ?? null,
+                marketplace: $data['marketplace'] ?? null,
+                listingTerms: isset($data['listingTerms']) ? ListingTerms::fromArray($data['listingTerms']) : null,
+            ),
+        };
     }
 }

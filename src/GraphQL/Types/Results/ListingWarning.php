@@ -28,12 +28,17 @@ readonly class ListingWarning
     ) {}
 
     /** @param array<string, mixed> $data */
-    public static function fromArray(array $data): self
+    public static function fromArray(array $data): self|ListingValidationWarning|StandardListingWarning|SubsidiaryListingWarning
     {
-        return new self(
-            warningCode: $data['warningCode'] ?? null,
-            warningMessage: $data['warningMessage'] ?? null,
-            additionalInformation: array_map(fn($item) => NameValuePair::fromArray($item), $data['additionalInformation'] ?? []),
-        );
+        return match ($data['__typename'] ?? null) {
+            'ListingValidationWarning' => ListingValidationWarning::fromArray($data),
+            'StandardListingWarning' => StandardListingWarning::fromArray($data),
+            'SubsidiaryListingWarning' => SubsidiaryListingWarning::fromArray($data),
+            default => new self(
+                warningCode: $data['warningCode'] ?? null,
+                warningMessage: $data['warningMessage'] ?? null,
+                additionalInformation: array_map(fn($item) => NameValuePair::fromArray($item), $data['additionalInformation'] ?? []),
+            ),
+        };
     }
 }
