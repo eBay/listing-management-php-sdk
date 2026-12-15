@@ -22,7 +22,7 @@ readonly class CreateSecondChanceListingValidationSuccess
 {
     public function __construct(
         public ?SellerListing $listing = null,
-        /** @var ListingWarning[] */
+        /** @var (ListingWarning|ListingValidationWarning|StandardListingWarning|SubsidiaryListingWarning)[] */
         public array $warnings = [],
     ) {}
 

@@ -23,9 +23,9 @@ readonly class UpdateListingValidationError
     public function __construct(
         public ?string $errorCode = null,
         public ?string $errorMessage = null,
-        /** @var ListingValidationRuleViolation[] */
+        /** @var (ListingValidationRuleViolation|StandardListingValidationRuleViolation|SubsidiaryListingViolation)[] */
         public array $violations = [],
-        /** @var ListingWarning[] */
+        /** @var (ListingWarning|ListingValidationWarning|StandardListingWarning|SubsidiaryListingWarning)[] */
         public array $warnings = [],
     ) {}
 

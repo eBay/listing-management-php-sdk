@@ -24,7 +24,7 @@ readonly class SellerListingSearchInvalidInput
         public ?string $displayableErrorMessage = null,
         public ?string $errorCode = null,
         public ?string $errorMessage = null,
-        /** @var SellerListingSearchInputError[] */
+        /** @var (SellerListingSearchInputError|ListingIdsExceedMaxError|MinPriceExceedsMaxPriceError|PaginationPageSizeExceedError|PaginationTotalFetchLimitExceedError|PrimaryCategoryExceedMaxError|PrimaryStoreCategoryExceedMaxError|SellerListingSearchInvalidPageCursorError|SkusExceedMaxCountError|SkusExceedMaxLengthError|StartDateAfterEndDateError)[] */
         public array $validationErrors = [],
     ) {}
 

@@ -22,7 +22,7 @@ readonly class ListingSuccess
 {
     public function __construct(
         public ?string $listingId = null,
-        public ?ListingV2 $listing = null,
+        public ListingV2|SingleSkuListing|VariationListing|null $listing = null,
     ) {}
 
     /** @param array<string, mixed> $data */

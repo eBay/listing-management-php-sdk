@@ -22,7 +22,7 @@ readonly class UpdateInventorySuccess
 {
     public function __construct(
         public ?ListingItemIdentifier $listingItemIdentifier = null,
-        /** @var ListingWarning[] */
+        /** @var (ListingWarning|ListingValidationWarning|StandardListingWarning|SubsidiaryListingWarning)[] */
         public array $warnings = [],
     ) {}
 

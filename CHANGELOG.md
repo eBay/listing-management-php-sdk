@@ -1,5 +1,21 @@
 # ChangeLog
 
+## 0.4.0 (12/15/2026)
+
+### Breaking changes
+
+- GraphQL input classes' `fromArray()` no longer unwraps data nested under an `input` key. Pass the input object's fields directly.
+
+- The following operations changed signature on `ListingGraphQLClient`:
+| Operation | Previous signature | New signature |
+| --- | --- | --- |
+| `sellerListingSearch` | `sellerListingSearch(?string accessToken, ?RequestOptions requestOptions)` | `sellerListingSearch(?SellerActiveListingSearchInput activeListingsSearchInput, ?SellerEndedListingSearchInput endedListingsSearchInput, ?SellerScheduledListingSearchInput scheduledListingsSearchInput, ?string accessToken, ?RequestOptions requestOptions)` |
+
+### Fixed
+
+- `sellerListingSearch()` took no search criteria and always sent empty GraphQL variables. It now takes `$activeListingsSearchInput`, `$endedListingsSearchInput` and `$scheduledListingsSearchInput` and sends the ones you pass.
+- GraphQL fields typed as an interface now decode as the concrete class named by `__typename`, for example `ListingWarning` as `ListingValidationWarning`, `StandardListingWarning` or `SubsidiaryListingWarning`. This covers `ListingV2`, `ListingValidationRuleViolation`, `ListingWarning` and `SellerListingSearchInputError`. Data without `__typename`, or with a type the SDK does not know, still decodes as the base class.
+
 ## 0.3.1 (12/11/2026)
 
 ### Security

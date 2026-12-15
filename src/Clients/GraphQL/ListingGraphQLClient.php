@@ -26,7 +26,10 @@ use EBay\ListingManagement\GraphQL\Types\Inputs\CreateSecondChanceListingInput;
 use EBay\ListingManagement\GraphQL\Types\Inputs\EndListingInput;
 use EBay\ListingManagement\GraphQL\Types\Inputs\ListingPreviewsCreationTaskByIdInput;
 use EBay\ListingManagement\GraphQL\Types\Inputs\RelistListingInput;
+use EBay\ListingManagement\GraphQL\Types\Inputs\SellerActiveListingSearchInput;
+use EBay\ListingManagement\GraphQL\Types\Inputs\SellerEndedListingSearchInput;
 use EBay\ListingManagement\GraphQL\Types\Inputs\SellerListingsInput;
+use EBay\ListingManagement\GraphQL\Types\Inputs\SellerScheduledListingSearchInput;
 use EBay\ListingManagement\GraphQL\Types\Inputs\StartListingPreviewsCreationInput;
 use EBay\ListingManagement\GraphQL\Types\Inputs\UpdateListingInput;
 use EBay\ListingManagement\GraphQL\Types\Inputs\UserSavedSearchesInput;
@@ -73,7 +76,9 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::BULK_UPDATE_INVENTORY(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
@@ -84,7 +89,9 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::CREATE_LISTING(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
@@ -95,7 +102,9 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::CREATE_SECOND_CHANCE_LISTING(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
@@ -106,7 +115,9 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::END_LISTING(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
@@ -117,7 +128,9 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::LISTING_PREVIEWS_CREATION_TASK_BY_ID(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
@@ -128,7 +141,9 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::RELIST_LISTING(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
@@ -139,18 +154,27 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::SELLER_LISTINGS(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
         return SellerListingsResult::fromArray($data['sellerListings'] ?? []);
     }
 
-    public function sellerListingSearch(?string $accessToken = null, ?RequestOptions $requestOptions = null): SellerListingSearchResult
+    public function sellerListingSearch(?SellerActiveListingSearchInput $activeListingsSearchInput = null, ?SellerEndedListingSearchInput $endedListingsSearchInput = null, ?SellerScheduledListingSearchInput $scheduledListingsSearchInput = null, ?string $accessToken = null, ?RequestOptions $requestOptions = null): SellerListingSearchResult
     {
         $data = $this->dynamic->execute(
             ListingOperations::SELLER_LISTING_SEARCH(),
-            [],
+            array_filter(
+                [
+                    'activeListings_searchInput' => $activeListingsSearchInput !== null ? (object)$activeListingsSearchInput->toArray() : null,
+                    'endedListings_searchInput' => $endedListingsSearchInput !== null ? (object)$endedListingsSearchInput->toArray() : null,
+                    'scheduledListings_searchInput' => $scheduledListingsSearchInput !== null ? (object)$scheduledListingsSearchInput->toArray() : null,
+                ],
+                static fn($value) => $value !== null,
+            ),
             $accessToken,
             $requestOptions
         );
@@ -161,7 +185,9 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::START_LISTING_PREVIEWS_CREATION(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
@@ -172,7 +198,9 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::UPDATE_LISTING(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
@@ -183,7 +211,12 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::USER_SAVED_SEARCHES(),
-            $input !== null ? ['input' => (object)$input->toArray()] : [],
+            array_filter(
+                [
+                    'input' => $input !== null ? (object)$input->toArray() : null,
+                ],
+                static fn($value) => $value !== null,
+            ),
             $accessToken,
             $requestOptions
         );
@@ -194,7 +227,12 @@ final class ListingGraphQLClient
     {
         $data = $this->dynamic->execute(
             ListingOperations::VIDEOS_BY_IDS(),
-            $input !== null ? ['input' => (object)$input->toArray()] : [],
+            array_filter(
+                [
+                    'input' => $input !== null ? (object)$input->toArray() : null,
+                ],
+                static fn($value) => $value !== null,
+            ),
             $accessToken,
             $requestOptions
         );

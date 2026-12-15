@@ -24,7 +24,7 @@ readonly class CreateListingSuccess
         public ?SellerListing $listing = null,
         /** @var SellerListingFee[] */
         public array $listingFees = [],
-        /** @var ListingWarning[] */
+        /** @var (ListingWarning|ListingValidationWarning|StandardListingWarning|SubsidiaryListingWarning)[] */
         public array $warnings = [],
     ) {}
 
