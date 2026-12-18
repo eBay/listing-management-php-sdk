@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type is used to provide details about the status of the Store Task.
+ * This type is used to provide details about the status of the store Task.
 */
 class StoreTaskType implements AdditionalDataHolder, Parsable 
 {
@@ -32,17 +32,17 @@ class StoreTaskType implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $id The unique identifier of an eBay Store async task.
+     * @var string|null $id The unique identifier of an eBay store task.
     */
     private ?string $id = null;
     
     /**
-     * @var string|null $message The value indicates the status description of the async task, especially in case of failures (reason of failure).It follows the Asynchronous Request Pattern in eBay REST Documentation. More detail please see : https://pages.github.corp.ebay.com/vat/ebay-rest-standards/docs/UniformInterface/ResourceManipulation/AsyncRequestPattern
+     * @var string|null $message This field provides a textual description on the status of the store task, and could help the user troubleshoot any issue that may have occurred when eBay was processing the store task.
     */
     private ?string $message = null;
     
     /**
-     * @var StoreTaskStatusEnum|null $status The enumeration value indicates the status of processing for the eBay Store Async Task.It follows the Asynchronous Request Pattern in eBay REST Documentation. More detail please see : 
+     * @var StoreTaskStatusEnum|null $status The enumeration value here indicates the processing status of the task. See the <b>StoreTaskStatusEnum</b> type for more information on applicable status values.
     */
     private ?StoreTaskStatusEnum $status = null;
     
@@ -90,7 +90,7 @@ class StoreTaskType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the id property value. The unique identifier of an eBay Store async task.
+     * Gets the id property value. The unique identifier of an eBay store task.
      * @return string|null
     */
     public function getId(): ?string {
@@ -98,7 +98,7 @@ class StoreTaskType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the message property value. The value indicates the status description of the async task, especially in case of failures (reason of failure).It follows the Asynchronous Request Pattern in eBay REST Documentation. More detail please see : https://pages.github.corp.ebay.com/vat/ebay-rest-standards/docs/UniformInterface/ResourceManipulation/AsyncRequestPattern
+     * Gets the message property value. This field provides a textual description on the status of the store task, and could help the user troubleshoot any issue that may have occurred when eBay was processing the store task.
      * @return string|null
     */
     public function getMessage(): ?string {
@@ -106,7 +106,7 @@ class StoreTaskType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the status property value. The enumeration value indicates the status of processing for the eBay Store Async Task.It follows the Asynchronous Request Pattern in eBay REST Documentation. More detail please see : 
+     * Gets the status property value. The enumeration value here indicates the processing status of the task. See the <b>StoreTaskStatusEnum</b> type for more information on applicable status values.
      * @return StoreTaskStatusEnum|null
     */
     public function getStatus(): ?StoreTaskStatusEnum {
@@ -142,7 +142,7 @@ class StoreTaskType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the id property value. The unique identifier of an eBay Store async task.
+     * Sets the id property value. The unique identifier of an eBay store task.
      * @param string|null $value Value to set for the id property.
     */
     public function setId(?string $value): void {
@@ -150,7 +150,7 @@ class StoreTaskType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the message property value. The value indicates the status description of the async task, especially in case of failures (reason of failure).It follows the Asynchronous Request Pattern in eBay REST Documentation. More detail please see : https://pages.github.corp.ebay.com/vat/ebay-rest-standards/docs/UniformInterface/ResourceManipulation/AsyncRequestPattern
+     * Sets the message property value. This field provides a textual description on the status of the store task, and could help the user troubleshoot any issue that may have occurred when eBay was processing the store task.
      * @param string|null $value Value to set for the message property.
     */
     public function setMessage(?string $value): void {
@@ -158,7 +158,7 @@ class StoreTaskType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the status property value. The enumeration value indicates the status of processing for the eBay Store Async Task.It follows the Asynchronous Request Pattern in eBay REST Documentation. More detail please see : 
+     * Sets the status property value. The enumeration value here indicates the processing status of the task. See the <b>StoreTaskStatusEnum</b> type for more information on applicable status values.
      * @param StoreTaskStatusEnum|null $value Value to set for the status property.
     */
     public function setStatus(?StoreTaskStatusEnum $value): void {

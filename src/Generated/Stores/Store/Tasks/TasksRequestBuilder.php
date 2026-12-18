@@ -33,7 +33,7 @@ class TasksRequestBuilder extends BaseRequestBuilder
 {
     /**
      * Gets an item from the EBay/ListingManagement/Generated/Stores.store.tasks.item collection
-     * @param string $task_id The unique identifier of an eBay Store async task. A taskId value is returned in the response of a successful other calls. (e.g.addStoreCategory, moveStoreCategory, deleteStoreCategory).
+     * @param string $task_id The unique identifier of an eBay Store async task. A <b>taskId</b> value is returned in the response of a successful asynch request such as <b>addStoreCategory</b>, <b>moveStoreCategory</b>, or <b>deleteStoreCategory</b>.
      * @return WithTask_ItemRequestBuilder
     */
     public function byTask_id(string $task_id): WithTask_ItemRequestBuilder {
@@ -57,7 +57,7 @@ class TasksRequestBuilder extends BaseRequestBuilder
     }
 
     /**
-     * This method retrieves the status of all async store tasks for a store. Every task is set as FAILED or COMPLETED once it's execution time reaches 24 hours.
+     * This method retrieves the status of all recent async store operation tasks for an eBay store. Every task goes to either the <code>FAILED</code> or <code>COMPLETED</code> state within 24 hours after the task is submitted.
      * @param TasksRequestBuilderGetRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return Promise<GetStoreTasksResponseType|null>
      * @throws Exception
@@ -72,7 +72,7 @@ class TasksRequestBuilder extends BaseRequestBuilder
     }
 
     /**
-     * This method retrieves the status of all async store tasks for a store. Every task is set as FAILED or COMPLETED once it's execution time reaches 24 hours.
+     * This method retrieves the status of all recent async store operation tasks for an eBay store. Every task goes to either the <code>FAILED</code> or <code>COMPLETED</code> state within 24 hours after the task is submitted.
      * @param TasksRequestBuilderGetRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return RequestInformation
     */
