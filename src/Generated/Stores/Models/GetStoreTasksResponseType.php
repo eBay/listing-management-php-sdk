@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * The base response of a getStoreTasks call.
+ * The base response type of the <b>getStoreTasks</b> method.
 */
 class GetStoreTasksResponseType implements AdditionalDataHolder, Parsable 
 {

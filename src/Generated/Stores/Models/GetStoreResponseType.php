@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * The base response type of the getStore call. This response consists of the data describinga seller's eBay store, and includes the eBay Store name, the description of the store, the URL to the eBay Store.
+ * The base response type of the <b>getStore</b> method. It is used to describe a seller's eBay store, and includes the eBay Store name, the description of the store, and the URL to the eBay Store.
 */
 class GetStoreResponseType implements AdditionalDataHolder, Parsable 
 {
@@ -37,7 +37,7 @@ class GetStoreResponseType implements AdditionalDataHolder, Parsable
     private ?string $description = null;
     
     /**
-     * @var string|null $lastOpenedTime Indicates the time the store was last opened or reopened.
+     * @var string|null $lastOpenedTime This timestamp indicates the last time that the store was last opened or reopened.
     */
     private ?string $lastOpenedTime = null;
     
@@ -52,12 +52,12 @@ class GetStoreResponseType implements AdditionalDataHolder, Parsable
     private ?string $name = null;
     
     /**
-     * @var string|null $url The complete URL of the user's Store. This field is only ever returned, and does not need to be explicitly set.
+     * @var string|null $url The complete URL of the user's Store.
     */
     private ?string $url = null;
     
     /**
-     * @var string|null $urlPath The URL path of the Store (58 characters maximum). Only if you are using Chinese characters in theName property do you need to use this field, such as if you are opening a Store on the Taiwan site.The reason for this is that the URL path is normally derived from the Store name, but it cannot be derivedfrom the name of the Store if it contains Chinese characters because URLs cannot contain Chinese characters.
+     * @var string|null $urlPath The relative URL path of the Store..
     */
     private ?string $urlPath = null;
     
@@ -110,7 +110,7 @@ class GetStoreResponseType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the lastOpenedTime property value. Indicates the time the store was last opened or reopened.
+     * Gets the lastOpenedTime property value. This timestamp indicates the last time that the store was last opened or reopened.
      * @return string|null
     */
     public function getLastOpenedTime(): ?string {
@@ -134,7 +134,7 @@ class GetStoreResponseType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the url property value. The complete URL of the user's Store. This field is only ever returned, and does not need to be explicitly set.
+     * Gets the url property value. The complete URL of the user's Store.
      * @return string|null
     */
     public function getUrl(): ?string {
@@ -142,7 +142,7 @@ class GetStoreResponseType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the urlPath property value. The URL path of the Store (58 characters maximum). Only if you are using Chinese characters in theName property do you need to use this field, such as if you are opening a Store on the Taiwan site.The reason for this is that the URL path is normally derived from the Store name, but it cannot be derivedfrom the name of the Store if it contains Chinese characters because URLs cannot contain Chinese characters.
+     * Gets the urlPath property value. The relative URL path of the Store..
      * @return string|null
     */
     public function getUrlPath(): ?string {
@@ -180,7 +180,7 @@ class GetStoreResponseType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the lastOpenedTime property value. Indicates the time the store was last opened or reopened.
+     * Sets the lastOpenedTime property value. This timestamp indicates the last time that the store was last opened or reopened.
      * @param string|null $value Value to set for the lastOpenedTime property.
     */
     public function setLastOpenedTime(?string $value): void {
@@ -204,7 +204,7 @@ class GetStoreResponseType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the url property value. The complete URL of the user's Store. This field is only ever returned, and does not need to be explicitly set.
+     * Sets the url property value. The complete URL of the user's Store.
      * @param string|null $value Value to set for the url property.
     */
     public function setUrl(?string $value): void {
@@ -212,7 +212,7 @@ class GetStoreResponseType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the urlPath property value. The URL path of the Store (58 characters maximum). Only if you are using Chinese characters in theName property do you need to use this field, such as if you are opening a Store on the Taiwan site.The reason for this is that the URL path is normally derived from the Store name, but it cannot be derivedfrom the name of the Store if it contains Chinese characters because URLs cannot contain Chinese characters.
+     * Sets the urlPath property value. The relative URL path of the Store..
      * @param string|null $value Value to set for the urlPath property.
     */
     public function setUrlPath(?string $value): void {

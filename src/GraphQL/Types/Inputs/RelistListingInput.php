@@ -24,6 +24,7 @@ readonly class RelistListingInput
         public ListingIdentifierInput $listingIdentifier,
         public string $marketplace,
         public ?string $idempotencyKey = null,
+        public ?bool $inventoryTrackingBySku = null,
         public ?RelistListingItemsInput $listingItems = null,
         public ?RelistListingTermsInput $listingTerms = null,
         public ?RelistListingVariationsInput $listingVariations = null,
@@ -36,6 +37,7 @@ readonly class RelistListingInput
     {
         return new self(
             idempotencyKey: $data['idempotencyKey'] ?? null,
+            inventoryTrackingBySku: $data['inventoryTrackingBySku'] ?? null,
             listingIdentifier: ListingIdentifierInput::fromArray($data['listingIdentifier']),
             listingItems: isset($data['listingItems']) ? RelistListingItemsInput::fromArray($data['listingItems']) : null,
             listingTerms: isset($data['listingTerms']) ? RelistListingTermsInput::fromArray($data['listingTerms']) : null,
@@ -52,6 +54,7 @@ readonly class RelistListingInput
         return array_filter(
             [
                 'idempotencyKey' => $this->idempotencyKey,
+                'inventoryTrackingBySku' => $this->inventoryTrackingBySku,
                 'listingIdentifier' => (object)$this->listingIdentifier->toArray(),
                 'listingItems' => $this->listingItems !== null ? (object)$this->listingItems->toArray() : null,
                 'listingTerms' => $this->listingTerms !== null ? (object)$this->listingTerms->toArray() : null,

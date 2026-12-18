@@ -46,8 +46,8 @@ class WithCategory_ItemRequestBuilder extends BaseRequestBuilder
     }
 
     /**
-     * This method is used to delete one custom category of a user's eBay store through an asynchronous request. A successful call returns the <b>getStoreTask</b> URI in the Location response header. Call <b>getStoreTask</b> (or <b>getStoreTasks</b>) method to retrieve the status of the delete category operation.<br><br><div class="msgbox_important"><p class="msgbox_importantInDiv" data-mc-autonum="&lt;b&gt;&lt;span style=&quot;color: #dd1e31;&quot; class=&quot;mcFormatColor&quot;&gt;Important! &lt;/span&gt;&lt;/b&gt;"><span class="autonumber"><span><b><span style="color: #dd1e31;" class="mcFormatColor">Important!</span></b></span></span> If you initiate a category change, you cannot make additional category changes until the previous change request has completed. Use getStoreTask (or getStoreTasks) method to get latest status of your last request.</p></div>
-     * @param DeleteStoreCategoryRequestType $body This call is used to delete one category of a user's eBay store.
+     * This method is used to delete one custom category on a user's eBay store through an asynchronous request. A successful call returns the <b>getStoreTask</b> URI in the <b>Location</b> response header. Call <b>getStoreTask</b> (or <b>getStoreTasks</b>) method to retrieve the status of the delete category operation.<br><br><div class="msgbox_important"><p class="msgbox_importantInDiv" data-mc-autonum="&lt;b&gt;&lt;span style=&quot;color: #dd1e31;&quot; class=&quot;mcFormatColor&quot;&gt;Important! &lt;/span&gt;&lt;/b&gt;"><span class="autonumber"><span><b><span style="color: #dd1e31;" class="mcFormatColor">Important!</span></b></span></span> If you initiate a category change, you cannot make additional category changes until the previous change request has completed. Use <b>getStoreTask</b> (or <b>getStoreTasks</b>) method to get latest status of your last request.</p></div>
+     * @param DeleteStoreCategoryRequestType $body This method is used to delete one category on a user's eBay store.
      * @param WithCategory_ItemRequestBuilderDeleteRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return Promise<void|null>
      * @throws Exception
@@ -62,8 +62,8 @@ class WithCategory_ItemRequestBuilder extends BaseRequestBuilder
     }
 
     /**
-     * This method is used to rename the single category of a user's eBay store through a synchronous request.
-     * @param RenameStoreCategoryRequestType $body This call is used to rename the single category of a user's eBay store.
+     * This method is used to rename a single store category on a user's eBay Store through a synchronous request.
+     * @param RenameStoreCategoryRequestType $body This method is used to rename a single store category on a user's eBay Store.
      * @param WithCategory_ItemRequestBuilderPutRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return Promise<void|null>
      * @throws Exception
@@ -78,8 +78,8 @@ class WithCategory_ItemRequestBuilder extends BaseRequestBuilder
     }
 
     /**
-     * This method is used to delete one custom category of a user's eBay store through an asynchronous request. A successful call returns the <b>getStoreTask</b> URI in the Location response header. Call <b>getStoreTask</b> (or <b>getStoreTasks</b>) method to retrieve the status of the delete category operation.<br><br><div class="msgbox_important"><p class="msgbox_importantInDiv" data-mc-autonum="&lt;b&gt;&lt;span style=&quot;color: #dd1e31;&quot; class=&quot;mcFormatColor&quot;&gt;Important! &lt;/span&gt;&lt;/b&gt;"><span class="autonumber"><span><b><span style="color: #dd1e31;" class="mcFormatColor">Important!</span></b></span></span> If you initiate a category change, you cannot make additional category changes until the previous change request has completed. Use getStoreTask (or getStoreTasks) method to get latest status of your last request.</p></div>
-     * @param DeleteStoreCategoryRequestType $body This call is used to delete one category of a user's eBay store.
+     * This method is used to delete one custom category on a user's eBay store through an asynchronous request. A successful call returns the <b>getStoreTask</b> URI in the <b>Location</b> response header. Call <b>getStoreTask</b> (or <b>getStoreTasks</b>) method to retrieve the status of the delete category operation.<br><br><div class="msgbox_important"><p class="msgbox_importantInDiv" data-mc-autonum="&lt;b&gt;&lt;span style=&quot;color: #dd1e31;&quot; class=&quot;mcFormatColor&quot;&gt;Important! &lt;/span&gt;&lt;/b&gt;"><span class="autonumber"><span><b><span style="color: #dd1e31;" class="mcFormatColor">Important!</span></b></span></span> If you initiate a category change, you cannot make additional category changes until the previous change request has completed. Use <b>getStoreTask</b> (or <b>getStoreTasks</b>) method to get latest status of your last request.</p></div>
+     * @param DeleteStoreCategoryRequestType $body This method is used to delete one category on a user's eBay store.
      * @param WithCategory_ItemRequestBuilderDeleteRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return RequestInformation
     */
@@ -98,8 +98,8 @@ class WithCategory_ItemRequestBuilder extends BaseRequestBuilder
     }
 
     /**
-     * This method is used to rename the single category of a user's eBay store through a synchronous request.
-     * @param RenameStoreCategoryRequestType $body This call is used to rename the single category of a user's eBay store.
+     * This method is used to rename a single store category on a user's eBay Store through a synchronous request.
+     * @param RenameStoreCategoryRequestType $body This method is used to rename a single store category on a user's eBay Store.
      * @param WithCategory_ItemRequestBuilderPutRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return RequestInformation
     */

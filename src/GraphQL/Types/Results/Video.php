@@ -29,7 +29,7 @@ readonly class Video
         /** @var VideoPlaylist[] */
         public array $playlists = [],
         public VideoCorruptedError|VideoInternalProcessingError|VideoInvalidInputValidationError|VideoInvalidMediaStreamError|VideoModerationFailedError|VideoPlaylistGenerationError|VideoProcessingTimeoutError|VideoSystemResourceError|VideoThumbnailGenerationError|null $processingFailure = null,
-        public ?int $size = null,
+        public ?string $size = null,
         public ?string $status = null,
         public ?VideoThumbnail $thumbnail = null,
         public ?string $title = null,

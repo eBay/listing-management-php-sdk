@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * The base request type of the <b>renameStoreCategory</b> method. It is used to rename a customized eBay Store category.
+ * The base request type of the <b>renameStoreCategory</b> method. It is used to rename a custom eBay Store category.
 */
 class RenameStoreCategoryRequestType implements AdditionalDataHolder, Parsable 
 {
