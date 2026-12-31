@@ -44,7 +44,7 @@ class DisableRequestBuilder extends BaseRequestBuilder
     }
 
     /**
-     * This call disables the inventory location that is specified in the <strong>merchantLocationKey</strong> path parameter. Sellers can not load/modify inventory to disabled locations. Note that disabling a location will not affect any active eBay listings associated with the disabled location, but the seller will not be able modify the offers associated with a disabled location.</p><p>A successful call will return an HTTP status value of <code>200 OK</code>.
+     * This call disables the inventory location that is specified in the <strong>merchantLocationKey</strong> path parameter. Sellers can not load/modify inventory to disabled locations. Note that disabling a location will not affect any active eBay listings associated with the disabled location, but the seller will not be able to modify the offers associated with a disabled location.</p><p>A successful call will return an HTTP status value of <code>200 OK</code>.
      * @param DisableRequestBuilderPostRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return Promise<DisablePostResponse|null>
      * @throws Exception
@@ -60,7 +60,7 @@ class DisableRequestBuilder extends BaseRequestBuilder
     }
 
     /**
-     * This call disables the inventory location that is specified in the <strong>merchantLocationKey</strong> path parameter. Sellers can not load/modify inventory to disabled locations. Note that disabling a location will not affect any active eBay listings associated with the disabled location, but the seller will not be able modify the offers associated with a disabled location.</p><p>A successful call will return an HTTP status value of <code>200 OK</code>.
+     * This call disables the inventory location that is specified in the <strong>merchantLocationKey</strong> path parameter. Sellers can not load/modify inventory to disabled locations. Note that disabling a location will not affect any active eBay listings associated with the disabled location, but the seller will not be able to modify the offers associated with a disabled location.</p><p>A successful call will return an HTTP status value of <code>200 OK</code>.
      * @param DisableRequestBuilderPostRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return RequestInformation
     */

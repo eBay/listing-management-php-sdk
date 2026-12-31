@@ -47,7 +47,7 @@ class Get_listing_feesRequestBuilder extends BaseRequestBuilder
 
     /**
      * This call is used to retrieve the expected listing fees for up to 250 unpublished offers. An array of one or more <a href="/develop/api/sell/inventory_api#sell-inventory_api-offer-getlistingfees.offerkeywithid.offerid" target="_blank">>offerId</a> values are passed in under the <a href="/develop/api/sell/inventory_api#sell-inventory_api-offer-getlistingfees.offerkeyswithid.offers" target="_blank">offers</a> container.<br><br>In the response payload, all listing fees are grouped by eBay marketplace, and listing fees per offer are not shown. A <a href="/develop/api/sell/inventory_api#sell-inventory_api-offer-getlistingfees.feesummary.fees" target="_blank">fees</a> container will be returned for each eBay marketplace where the seller is selling the products associated with the specified offers. <br><br>Errors will occur if the seller passes in <strong>offerIds</strong> that represent published offers, so this call should be made before the seller publishes offers with the <a href="/develop/api/sell/inventory_api#sell-inventory_api-offer-publishoffer" target="_blank">publishOffer</a>.
-     * @param OfferKeysWithId $body List of offers that needs fee information
+     * @param OfferKeysWithId $body List of offers that need fee information
      * @param Get_listing_feesRequestBuilderPostRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return Promise<FeesSummaryResponse|null>
      * @throws Exception
@@ -64,7 +64,7 @@ class Get_listing_feesRequestBuilder extends BaseRequestBuilder
 
     /**
      * This call is used to retrieve the expected listing fees for up to 250 unpublished offers. An array of one or more <a href="/develop/api/sell/inventory_api#sell-inventory_api-offer-getlistingfees.offerkeywithid.offerid" target="_blank">>offerId</a> values are passed in under the <a href="/develop/api/sell/inventory_api#sell-inventory_api-offer-getlistingfees.offerkeyswithid.offers" target="_blank">offers</a> container.<br><br>In the response payload, all listing fees are grouped by eBay marketplace, and listing fees per offer are not shown. A <a href="/develop/api/sell/inventory_api#sell-inventory_api-offer-getlistingfees.feesummary.fees" target="_blank">fees</a> container will be returned for each eBay marketplace where the seller is selling the products associated with the specified offers. <br><br>Errors will occur if the seller passes in <strong>offerIds</strong> that represent published offers, so this call should be made before the seller publishes offers with the <a href="/develop/api/sell/inventory_api#sell-inventory_api-offer-publishoffer" target="_blank">publishOffer</a>.
-     * @param OfferKeysWithId $body List of offers that needs fee information
+     * @param OfferKeysWithId $body List of offers that need fee information
      * @param Get_listing_feesRequestBuilderPostRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return RequestInformation
     */

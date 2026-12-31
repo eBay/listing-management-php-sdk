@@ -32,7 +32,7 @@ class BulkInventoryItem implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var array<InventoryItemWithSkuLocale>|null $requests The details of each inventory item that is being created or updated is passed in under this container. Up to 25 inventory item records can be created and/or updated with one <strong>bulkCreateOrReplaceInventoryItem</strong> call.
+     * @var array<InventoryItemWithSkuLocale>|null $requests The details of each inventory item that is being created or updated are passed in under this container. Up to 25 inventory item records can be created and/or updated with one <strong>bulkCreateOrReplaceInventoryItem</strong> call.
     */
     private ?array $requests = null;
     
@@ -72,7 +72,7 @@ class BulkInventoryItem implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the requests property value. The details of each inventory item that is being created or updated is passed in under this container. Up to 25 inventory item records can be created and/or updated with one <strong>bulkCreateOrReplaceInventoryItem</strong> call.
+     * Gets the requests property value. The details of each inventory item that is being created or updated are passed in under this container. Up to 25 inventory item records can be created and/or updated with one <strong>bulkCreateOrReplaceInventoryItem</strong> call.
      * @return array<InventoryItemWithSkuLocale>|null
     */
     public function getRequests(): ?array {
@@ -97,7 +97,7 @@ class BulkInventoryItem implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the requests property value. The details of each inventory item that is being created or updated is passed in under this container. Up to 25 inventory item records can be created and/or updated with one <strong>bulkCreateOrReplaceInventoryItem</strong> call.
+     * Sets the requests property value. The details of each inventory item that is being created or updated are passed in under this container. Up to 25 inventory item records can be created and/or updated with one <strong>bulkCreateOrReplaceInventoryItem</strong> call.
      * @param array<InventoryItemWithSkuLocale>|null $value Value to set for the requests property.
     */
     public function setRequests(?array $value): void {

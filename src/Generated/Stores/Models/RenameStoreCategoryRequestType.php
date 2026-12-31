@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * The base request type of the <b>renameStoreCategory</b> method. It is used to rename a customized eBay Store category.
+ * The base request type of the <b>renameStoreCategory</b> method. It is used to rename a custom eBay Store category.
 */
 class RenameStoreCategoryRequestType implements AdditionalDataHolder, Parsable 
 {
@@ -32,7 +32,7 @@ class RenameStoreCategoryRequestType implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $categoryName The seller-specified name of the custom category. This is the new name of the category specified through path parameter.<br><br> <b>Max Length: </b>35
+     * @var string|null $categoryName The seller-specified name of the custom category. This is the new name of the category specified through the path parameter.<br><br> <b>Max Length: </b>35
     */
     private ?string $categoryName = null;
     
@@ -61,7 +61,7 @@ class RenameStoreCategoryRequestType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the categoryName property value. The seller-specified name of the custom category. This is the new name of the category specified through path parameter.<br><br> <b>Max Length: </b>35
+     * Gets the categoryName property value. The seller-specified name of the custom category. This is the new name of the category specified through the path parameter.<br><br> <b>Max Length: </b>35
      * @return string|null
     */
     public function getCategoryName(): ?string {
@@ -97,7 +97,7 @@ class RenameStoreCategoryRequestType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the categoryName property value. The seller-specified name of the custom category. This is the new name of the category specified through path parameter.<br><br> <b>Max Length: </b>35
+     * Sets the categoryName property value. The seller-specified name of the custom category. This is the new name of the category specified through the path parameter.<br><br> <b>Max Length: </b>35
      * @param string|null $value Value to set for the categoryName property.
     */
     public function setCategoryName(?string $value): void {

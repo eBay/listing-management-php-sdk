@@ -22,6 +22,8 @@ readonly class UpdateListingVariationsInput
 {
     public function __construct(
         public ?UpdateListingVariationImagesVaryByTraitInput $imagesVaryByTrait = null,
+        /** @var UpdateListingVariationTraitRenameInput[] */
+        public ?array $variationTraitRenames = null,
         /** @var NameValuesPairInput[] */
         public ?array $variationTraits = null,
     ) {}
@@ -31,6 +33,7 @@ readonly class UpdateListingVariationsInput
     {
         return new self(
             imagesVaryByTrait: isset($data['imagesVaryByTrait']) ? UpdateListingVariationImagesVaryByTraitInput::fromArray($data['imagesVaryByTrait']) : null,
+            variationTraitRenames: array_map(fn($item) => UpdateListingVariationTraitRenameInput::fromArray($item), $data['variationTraitRenames'] ?? []),
             variationTraits: array_map(fn($item) => NameValuesPairInput::fromArray($item), $data['variationTraits'] ?? []),
         );
     }
@@ -41,6 +44,7 @@ readonly class UpdateListingVariationsInput
         return array_filter(
             [
                 'imagesVaryByTrait' => $this->imagesVaryByTrait !== null ? (object)$this->imagesVaryByTrait->toArray() : null,
+                'variationTraitRenames' => $this->variationTraitRenames !== null ? array_map(fn(UpdateListingVariationTraitRenameInput $item) => $item->toArray(), $this->variationTraitRenames) : null,
                 'variationTraits' => $this->variationTraits !== null ? array_map(fn(NameValuesPairInput $item) => $item->toArray(), $this->variationTraits) : null,
             ],
             static fn($value) => $value !== null,

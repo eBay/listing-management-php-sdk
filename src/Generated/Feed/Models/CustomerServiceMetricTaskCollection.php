@@ -57,7 +57,7 @@ class CustomerServiceMetricTaskCollection implements AdditionalDataHolder, Parsa
     private ?string $prev = null;
     
     /**
-     * @var array<ServiceMetricsTask>|null $tasks An array of the customer service tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria excludes all tasks.
+     * @var array<ServiceMetricsTask>|null $tasks An array of the customer service tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria exclude all tasks.
     */
     private ?array $tasks = null;
     
@@ -151,7 +151,7 @@ class CustomerServiceMetricTaskCollection implements AdditionalDataHolder, Parsa
     }
 
     /**
-     * Gets the tasks property value. An array of the customer service tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria excludes all tasks.
+     * Gets the tasks property value. An array of the customer service tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria exclude all tasks.
      * @return array<ServiceMetricsTask>|null
     */
     public function getTasks(): ?array {
@@ -230,7 +230,7 @@ class CustomerServiceMetricTaskCollection implements AdditionalDataHolder, Parsa
     }
 
     /**
-     * Sets the tasks property value. An array of the customer service tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria excludes all tasks.
+     * Sets the tasks property value. An array of the customer service tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria exclude all tasks.
      * @param array<ServiceMetricsTask>|null $value Value to set for the tasks property.
     */
     public function setTasks(?array $value): void {

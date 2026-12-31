@@ -42,7 +42,7 @@ class BestOffer implements AdditionalDataHolder, Parsable
     private ?Amount $autoDeclinePrice = null;
     
     /**
-     * @var bool|null $bestOfferEnabled This field indicates whether or not the Best Offer feature is enabled for the listing. A seller can enable the Best Offer feature for a listing as long as the category supports the Best Offer feature.<br><br>The seller includes this field and sets its value to <code>true</code> to enable Best Offer feature.<br><br><span class="tablenote"><b>Note:</b> Best Offer is not available for multi-variation listings.</span>
+     * @var bool|null $bestOfferEnabled This field indicates whether or not the Best Offer feature is enabled for the listing. A seller can enable the Best Offer feature for a listing as long as the category supports the Best Offer feature.<br><br>The seller includes this field and sets its value to <code>true</code> to enable the Best Offer feature.<br><br><span class="tablenote"><b>Note:</b> Best Offer is not available for multi-variation listings.</span>
     */
     private ?bool $bestOfferEnabled = null;
     
@@ -87,7 +87,7 @@ class BestOffer implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the bestOfferEnabled property value. This field indicates whether or not the Best Offer feature is enabled for the listing. A seller can enable the Best Offer feature for a listing as long as the category supports the Best Offer feature.<br><br>The seller includes this field and sets its value to <code>true</code> to enable Best Offer feature.<br><br><span class="tablenote"><b>Note:</b> Best Offer is not available for multi-variation listings.</span>
+     * Gets the bestOfferEnabled property value. This field indicates whether or not the Best Offer feature is enabled for the listing. A seller can enable the Best Offer feature for a listing as long as the category supports the Best Offer feature.<br><br>The seller includes this field and sets its value to <code>true</code> to enable the Best Offer feature.<br><br><span class="tablenote"><b>Note:</b> Best Offer is not available for multi-variation listings.</span>
      * @return bool|null
     */
     public function getBestOfferEnabled(): ?bool {
@@ -143,7 +143,7 @@ class BestOffer implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the bestOfferEnabled property value. This field indicates whether or not the Best Offer feature is enabled for the listing. A seller can enable the Best Offer feature for a listing as long as the category supports the Best Offer feature.<br><br>The seller includes this field and sets its value to <code>true</code> to enable Best Offer feature.<br><br><span class="tablenote"><b>Note:</b> Best Offer is not available for multi-variation listings.</span>
+     * Sets the bestOfferEnabled property value. This field indicates whether or not the Best Offer feature is enabled for the listing. A seller can enable the Best Offer feature for a listing as long as the category supports the Best Offer feature.<br><br>The seller includes this field and sets its value to <code>true</code> to enable the Best Offer feature.<br><br><span class="tablenote"><b>Note:</b> Best Offer is not available for multi-variation listings.</span>
      * @param bool|null $value Value to set for the bestOfferEnabled property.
     */
     public function setBestOfferEnabled(?bool $value): void {

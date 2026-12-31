@@ -57,7 +57,7 @@ class UserScheduleCollection implements AdditionalDataHolder, Parsable
     private ?string $prev = null;
     
     /**
-     * @var array<UserScheduleResponse>|null $schedules An array of the schedules on this page. An empty array is returned if the filter criteria excludes all tasks.
+     * @var array<UserScheduleResponse>|null $schedules An array of the schedules on this page. An empty array is returned if the filter criteria exclude all tasks.
     */
     private ?array $schedules = null;
     
@@ -148,7 +148,7 @@ class UserScheduleCollection implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the schedules property value. An array of the schedules on this page. An empty array is returned if the filter criteria excludes all tasks.
+     * Gets the schedules property value. An array of the schedules on this page. An empty array is returned if the filter criteria exclude all tasks.
      * @return array<UserScheduleResponse>|null
     */
     public function getSchedules(): ?array {
@@ -227,7 +227,7 @@ class UserScheduleCollection implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the schedules property value. An array of the schedules on this page. An empty array is returned if the filter criteria excludes all tasks.
+     * Sets the schedules property value. An array of the schedules on this page. An empty array is returned if the filter criteria exclude all tasks.
      * @param array<UserScheduleResponse>|null $value Value to set for the schedules property.
     */
     public function setSchedules(?array $value): void {

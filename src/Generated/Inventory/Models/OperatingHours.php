@@ -37,7 +37,7 @@ class OperatingHours implements AdditionalDataHolder, Parsable
     private ?DayOfWeekEnum $dayOfWeekEnum = null;
     
     /**
-     * @var array<Interval>|null $intervals This container is used to define the opening and closing times of a store location's working day (defined in the <strong>dayOfWeekEnum</strong> field). An <strong>intervals</strong> container is needed for each day of the week that the store location is open. If a store location closes for lunch (or any other period during the day) and then reopens, multiple <strong>open</strong> and <strong>close</strong> pairs are needed <br><br>This container is returned if operating hours are defined for the store location.
+     * @var array<Interval>|null $intervals This container is used to define the opening and closing times of a store location's working day (defined in the <strong>dayOfWeekEnum</strong> field). An <strong>intervals</strong> container is needed for each day of the week that the store location is open. If a store location closes for lunch (or any other period during the day) and then reopens, multiple <strong>open</strong> and <strong>close</strong> pairs are needed.<br><br>This container is returned if operating hours are defined for the store location.
     */
     private ?array $intervals = null;
     
@@ -86,7 +86,7 @@ class OperatingHours implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the intervals property value. This container is used to define the opening and closing times of a store location's working day (defined in the <strong>dayOfWeekEnum</strong> field). An <strong>intervals</strong> container is needed for each day of the week that the store location is open. If a store location closes for lunch (or any other period during the day) and then reopens, multiple <strong>open</strong> and <strong>close</strong> pairs are needed <br><br>This container is returned if operating hours are defined for the store location.
+     * Gets the intervals property value. This container is used to define the opening and closing times of a store location's working day (defined in the <strong>dayOfWeekEnum</strong> field). An <strong>intervals</strong> container is needed for each day of the week that the store location is open. If a store location closes for lunch (or any other period during the day) and then reopens, multiple <strong>open</strong> and <strong>close</strong> pairs are needed.<br><br>This container is returned if operating hours are defined for the store location.
      * @return array<Interval>|null
     */
     public function getIntervals(): ?array {
@@ -120,7 +120,7 @@ class OperatingHours implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the intervals property value. This container is used to define the opening and closing times of a store location's working day (defined in the <strong>dayOfWeekEnum</strong> field). An <strong>intervals</strong> container is needed for each day of the week that the store location is open. If a store location closes for lunch (or any other period during the day) and then reopens, multiple <strong>open</strong> and <strong>close</strong> pairs are needed <br><br>This container is returned if operating hours are defined for the store location.
+     * Sets the intervals property value. This container is used to define the opening and closing times of a store location's working day (defined in the <strong>dayOfWeekEnum</strong> field). An <strong>intervals</strong> container is needed for each day of the week that the store location is open. If a store location closes for lunch (or any other period during the day) and then reopens, multiple <strong>open</strong> and <strong>close</strong> pairs are needed.<br><br>This container is returned if operating hours are defined for the store location.
      * @param array<Interval>|null $value Value to set for the intervals property.
     */
     public function setIntervals(?array $value): void {

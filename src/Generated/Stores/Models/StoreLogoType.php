@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type is used to provide url of the seller's store logo.
+ * This type is used to provide the URL of the seller's eBay store logo.
 */
 class StoreLogoType implements AdditionalDataHolder, Parsable 
 {
@@ -32,7 +32,7 @@ class StoreLogoType implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $url The URL of the seller's store logo.
+     * @var string|null $url The URL of the seller's eBay store logo.
     */
     private ?string $url = null;
     
@@ -72,7 +72,7 @@ class StoreLogoType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the url property value. The URL of the seller's store logo.
+     * Gets the url property value. The URL of the seller's eBay store logo.
      * @return string|null
     */
     public function getUrl(): ?string {
@@ -97,7 +97,7 @@ class StoreLogoType implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the url property value. The URL of the seller's store logo.
+     * Sets the url property value. The URL of the seller's eBay store logo.
      * @param string|null $value Value to set for the url property.
     */
     public function setUrl(?string $value): void {

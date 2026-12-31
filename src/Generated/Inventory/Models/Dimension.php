@@ -42,7 +42,7 @@ class Dimension implements AdditionalDataHolder, Parsable
     private ?float $length = null;
     
     /**
-     * @var LengthUnitOfMeasureEnum|null $unit The unit of measurement used to specify the dimensions of a shipping package. All fields of the <strong>dimensions</strong> container are required if package dimensions are specified. If the English system of measurement is being used, the applicable values for dimension units are <code>FEET</code> and <code>INCH</code>. If the metric system of measurement is being used, the applicable values for weight units are <code>METER</code> and <code>CENTIMETER</code>. The metric system is used by most countries outside of the US.
+     * @var LengthUnitOfMeasureEnum|null $unit The unit of measurement used to specify the dimensions of a shipping package. All fields of the <strong>dimensions</strong> container are required if package dimensions are specified. If the English system of measurement is being used, the applicable values for dimension units are <code>FEET</code> and <code>INCH</code>. If the metric system of measurement is being used, the applicable values for dimension units are <code>METER</code> and <code>CENTIMETER</code>. The metric system is used by most countries outside of the US.
     */
     private ?LengthUnitOfMeasureEnum $unit = null;
     
@@ -106,7 +106,7 @@ class Dimension implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the unit property value. The unit of measurement used to specify the dimensions of a shipping package. All fields of the <strong>dimensions</strong> container are required if package dimensions are specified. If the English system of measurement is being used, the applicable values for dimension units are <code>FEET</code> and <code>INCH</code>. If the metric system of measurement is being used, the applicable values for weight units are <code>METER</code> and <code>CENTIMETER</code>. The metric system is used by most countries outside of the US.
+     * Gets the unit property value. The unit of measurement used to specify the dimensions of a shipping package. All fields of the <strong>dimensions</strong> container are required if package dimensions are specified. If the English system of measurement is being used, the applicable values for dimension units are <code>FEET</code> and <code>INCH</code>. If the metric system of measurement is being used, the applicable values for dimension units are <code>METER</code> and <code>CENTIMETER</code>. The metric system is used by most countries outside of the US.
      * @return LengthUnitOfMeasureEnum|null
     */
     public function getUnit(): ?LengthUnitOfMeasureEnum {
@@ -158,7 +158,7 @@ class Dimension implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the unit property value. The unit of measurement used to specify the dimensions of a shipping package. All fields of the <strong>dimensions</strong> container are required if package dimensions are specified. If the English system of measurement is being used, the applicable values for dimension units are <code>FEET</code> and <code>INCH</code>. If the metric system of measurement is being used, the applicable values for weight units are <code>METER</code> and <code>CENTIMETER</code>. The metric system is used by most countries outside of the US.
+     * Sets the unit property value. The unit of measurement used to specify the dimensions of a shipping package. All fields of the <strong>dimensions</strong> container are required if package dimensions are specified. If the English system of measurement is being used, the applicable values for dimension units are <code>FEET</code> and <code>INCH</code>. If the metric system of measurement is being used, the applicable values for dimension units are <code>METER</code> and <code>CENTIMETER</code>. The metric system is used by most countries outside of the US.
      * @param LengthUnitOfMeasureEnum|null $value Value to set for the unit property.
     */
     public function setUnit(?LengthUnitOfMeasureEnum $value): void {

@@ -52,12 +52,12 @@ class OfferSkuResponse implements AdditionalDataHolder, Parsable
     private ?string $offerId = null;
     
     /**
-     * @var string|null $sku The seller-defined Stock-Keeping Unit (SKU) of the inventory item. The <strong>sku</strong> value is required for each product offer that the seller is trying to create, and it is always returned to identified the product that is associated with the offer.
+     * @var string|null $sku The seller-defined Stock-Keeping Unit (SKU) of the inventory item. The <strong>sku</strong> value is required for each product offer that the seller is trying to create, and it is always returned to identify the product that is associated with the offer.
     */
     private ?string $sku = null;
     
     /**
-     * @var int|null $statusCode The integer value returned in this field is the http status code. If an offer is created successfully, the value returned in this field should be <code>200</code>. A user can view the <strong>HTTP status codes</strong> section for information on other status codes that may be returned with the <strong>bulkCreateOffer</strong> method.
+     * @var int|null $statusCode The integer value returned in this field is the HTTP status code. If an offer is created successfully, the value returned in this field should be <code>200</code>. A user can view the <strong>HTTP status codes</strong> section for information on other status codes that may be returned with the <strong>bulkCreateOffer</strong> method.
     */
     private ?int $statusCode = null;
     
@@ -140,7 +140,7 @@ class OfferSkuResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the sku property value. The seller-defined Stock-Keeping Unit (SKU) of the inventory item. The <strong>sku</strong> value is required for each product offer that the seller is trying to create, and it is always returned to identified the product that is associated with the offer.
+     * Gets the sku property value. The seller-defined Stock-Keeping Unit (SKU) of the inventory item. The <strong>sku</strong> value is required for each product offer that the seller is trying to create, and it is always returned to identify the product that is associated with the offer.
      * @return string|null
     */
     public function getSku(): ?string {
@@ -148,7 +148,7 @@ class OfferSkuResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the statusCode property value. The integer value returned in this field is the http status code. If an offer is created successfully, the value returned in this field should be <code>200</code>. A user can view the <strong>HTTP status codes</strong> section for information on other status codes that may be returned with the <strong>bulkCreateOffer</strong> method.
+     * Gets the statusCode property value. The integer value returned in this field is the HTTP status code. If an offer is created successfully, the value returned in this field should be <code>200</code>. A user can view the <strong>HTTP status codes</strong> section for information on other status codes that may be returned with the <strong>bulkCreateOffer</strong> method.
      * @return int|null
     */
     public function getStatusCode(): ?int {
@@ -219,7 +219,7 @@ class OfferSkuResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the sku property value. The seller-defined Stock-Keeping Unit (SKU) of the inventory item. The <strong>sku</strong> value is required for each product offer that the seller is trying to create, and it is always returned to identified the product that is associated with the offer.
+     * Sets the sku property value. The seller-defined Stock-Keeping Unit (SKU) of the inventory item. The <strong>sku</strong> value is required for each product offer that the seller is trying to create, and it is always returned to identify the product that is associated with the offer.
      * @param string|null $value Value to set for the sku property.
     */
     public function setSku(?string $value): void {
@@ -227,7 +227,7 @@ class OfferSkuResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the statusCode property value. The integer value returned in this field is the http status code. If an offer is created successfully, the value returned in this field should be <code>200</code>. A user can view the <strong>HTTP status codes</strong> section for information on other status codes that may be returned with the <strong>bulkCreateOffer</strong> method.
+     * Sets the statusCode property value. The integer value returned in this field is the HTTP status code. If an offer is created successfully, the value returned in this field should be <code>200</code>. A user can view the <strong>HTTP status codes</strong> section for information on other status codes that may be returned with the <strong>bulkCreateOffer</strong> method.
      * @param int|null $value Value to set for the statusCode property.
     */
     public function setStatusCode(?int $value): void {

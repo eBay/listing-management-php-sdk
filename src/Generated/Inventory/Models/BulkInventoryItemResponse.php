@@ -32,7 +32,7 @@ class BulkInventoryItemResponse implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var array<InventoryItemResponse>|null $responses This is the base container of the <strong>bulkCreateOrReplaceInventoryItem</strong> response. The results of each attempted inventory item creation/update is captured under this container.
+     * @var array<InventoryItemResponse>|null $responses This is the base container of the <strong>bulkCreateOrReplaceInventoryItem</strong> response. The results of each attempted inventory item creation/update are captured under this container.
     */
     private ?array $responses = null;
     
@@ -72,7 +72,7 @@ class BulkInventoryItemResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the responses property value. This is the base container of the <strong>bulkCreateOrReplaceInventoryItem</strong> response. The results of each attempted inventory item creation/update is captured under this container.
+     * Gets the responses property value. This is the base container of the <strong>bulkCreateOrReplaceInventoryItem</strong> response. The results of each attempted inventory item creation/update are captured under this container.
      * @return array<InventoryItemResponse>|null
     */
     public function getResponses(): ?array {
@@ -97,7 +97,7 @@ class BulkInventoryItemResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the responses property value. This is the base container of the <strong>bulkCreateOrReplaceInventoryItem</strong> response. The results of each attempted inventory item creation/update is captured under this container.
+     * Sets the responses property value. This is the base container of the <strong>bulkCreateOrReplaceInventoryItem</strong> response. The results of each attempted inventory item creation/update are captured under this container.
      * @param array<InventoryItemResponse>|null $value Value to set for the responses property.
     */
     public function setResponses(?array $value): void {

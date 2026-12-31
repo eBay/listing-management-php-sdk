@@ -32,7 +32,7 @@ class BulkGetInventoryItemResponse implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var array<GetInventoryItemResponse>|null $responses This is the base container of the <strong>bulkGetInventoryItem</strong> response. The results of each attempted inventory item retrieval is captured under this container.
+     * @var array<GetInventoryItemResponse>|null $responses This is the base container of the <strong>bulkGetInventoryItem</strong> response. The results of each attempted inventory item retrieval are captured under this container.
     */
     private ?array $responses = null;
     
@@ -72,7 +72,7 @@ class BulkGetInventoryItemResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the responses property value. This is the base container of the <strong>bulkGetInventoryItem</strong> response. The results of each attempted inventory item retrieval is captured under this container.
+     * Gets the responses property value. This is the base container of the <strong>bulkGetInventoryItem</strong> response. The results of each attempted inventory item retrieval are captured under this container.
      * @return array<GetInventoryItemResponse>|null
     */
     public function getResponses(): ?array {
@@ -97,7 +97,7 @@ class BulkGetInventoryItemResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the responses property value. This is the base container of the <strong>bulkGetInventoryItem</strong> response. The results of each attempted inventory item retrieval is captured under this container.
+     * Sets the responses property value. This is the base container of the <strong>bulkGetInventoryItem</strong> response. The results of each attempted inventory item retrieval are captured under this container.
      * @param array<GetInventoryItemResponse>|null $value Value to set for the responses property.
     */
     public function setResponses(?array $value): void {
