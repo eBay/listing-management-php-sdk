@@ -32,7 +32,7 @@ class BulkEbayOfferDetailsWithKeys implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var array<EbayOfferDetailsWithKeys>|null $requests The details of each offer that is being created is passed in under this container. Up to 25 offers can be created with one <strong>bulkCreateOffer</strong> call.
+     * @var array<EbayOfferDetailsWithKeys>|null $requests The details of each offer that is being created are passed in under this container. Up to 25 offers can be created with one <strong>bulkCreateOffer</strong> call.
     */
     private ?array $requests = null;
     
@@ -72,7 +72,7 @@ class BulkEbayOfferDetailsWithKeys implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the requests property value. The details of each offer that is being created is passed in under this container. Up to 25 offers can be created with one <strong>bulkCreateOffer</strong> call.
+     * Gets the requests property value. The details of each offer that is being created are passed in under this container. Up to 25 offers can be created with one <strong>bulkCreateOffer</strong> call.
      * @return array<EbayOfferDetailsWithKeys>|null
     */
     public function getRequests(): ?array {
@@ -97,7 +97,7 @@ class BulkEbayOfferDetailsWithKeys implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the requests property value. The details of each offer that is being created is passed in under this container. Up to 25 offers can be created with one <strong>bulkCreateOffer</strong> call.
+     * Sets the requests property value. The details of each offer that is being created are passed in under this container. Up to 25 offers can be created with one <strong>bulkCreateOffer</strong> call.
      * @param array<EbayOfferDetailsWithKeys>|null $value Value to set for the requests property.
     */
     public function setRequests(?array $value): void {

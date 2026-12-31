@@ -47,7 +47,7 @@ class GetInventoryItemResponse implements AdditionalDataHolder, Parsable
     private ?string $sku = null;
     
     /**
-     * @var int|null $statusCode The HTTP status code returned in this field indicates the success or failure of retrieving the inventory item record for the inventory item specified in the <strong>sku</strong> field. See the <strong>HTTP status codes</strong> table to see which each status code indicates.
+     * @var int|null $statusCode The HTTP status code returned in this field indicates the success or failure of retrieving the inventory item record for the inventory item specified in the <strong>sku</strong> field. See the <strong>HTTP status codes</strong> table to see what each status code indicates.
     */
     private ?int $statusCode = null;
     
@@ -120,7 +120,7 @@ class GetInventoryItemResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the statusCode property value. The HTTP status code returned in this field indicates the success or failure of retrieving the inventory item record for the inventory item specified in the <strong>sku</strong> field. See the <strong>HTTP status codes</strong> table to see which each status code indicates.
+     * Gets the statusCode property value. The HTTP status code returned in this field indicates the success or failure of retrieving the inventory item record for the inventory item specified in the <strong>sku</strong> field. See the <strong>HTTP status codes</strong> table to see what each status code indicates.
      * @return int|null
     */
     public function getStatusCode(): ?int {
@@ -181,7 +181,7 @@ class GetInventoryItemResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the statusCode property value. The HTTP status code returned in this field indicates the success or failure of retrieving the inventory item record for the inventory item specified in the <strong>sku</strong> field. See the <strong>HTTP status codes</strong> table to see which each status code indicates.
+     * Sets the statusCode property value. The HTTP status code returned in this field indicates the success or failure of retrieving the inventory item record for the inventory item specified in the <strong>sku</strong> field. See the <strong>HTTP status codes</strong> table to see what each status code indicates.
      * @param int|null $value Value to set for the statusCode property.
     */
     public function setStatusCode(?int $value): void {

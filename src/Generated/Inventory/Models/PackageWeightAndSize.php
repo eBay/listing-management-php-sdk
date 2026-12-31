@@ -47,7 +47,7 @@ class PackageWeightAndSize implements AdditionalDataHolder, Parsable
     private ?bool $shippingIrregular = null;
     
     /**
-     * @var Weight|null $weight This container is used to specify the weight of the shipping package that will be used to ship the inventory item. The weight of a shipping package are needed when calculated shipping is used, or if flat-rate shipping rates are used, but with a weight surcharge.<br><br>This field will be returned if package weight is set for the inventory item.
+     * @var Weight|null $weight This container is used to specify the weight of the shipping package that will be used to ship the inventory item. The weight of a shipping package is needed when calculated shipping is used, or if flat-rate shipping rates are used, but with a weight surcharge.<br><br>This field will be returned if package weight is set for the inventory item.
     */
     private ?Weight $weight = null;
     
@@ -114,7 +114,7 @@ class PackageWeightAndSize implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the weight property value. This container is used to specify the weight of the shipping package that will be used to ship the inventory item. The weight of a shipping package are needed when calculated shipping is used, or if flat-rate shipping rates are used, but with a weight surcharge.<br><br>This field will be returned if package weight is set for the inventory item.
+     * Gets the weight property value. This container is used to specify the weight of the shipping package that will be used to ship the inventory item. The weight of a shipping package is needed when calculated shipping is used, or if flat-rate shipping rates are used, but with a weight surcharge.<br><br>This field will be returned if package weight is set for the inventory item.
      * @return Weight|null
     */
     public function getWeight(): ?Weight {
@@ -166,7 +166,7 @@ class PackageWeightAndSize implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the weight property value. This container is used to specify the weight of the shipping package that will be used to ship the inventory item. The weight of a shipping package are needed when calculated shipping is used, or if flat-rate shipping rates are used, but with a weight surcharge.<br><br>This field will be returned if package weight is set for the inventory item.
+     * Sets the weight property value. This container is used to specify the weight of the shipping package that will be used to ship the inventory item. The weight of a shipping package is needed when calculated shipping is used, or if flat-rate shipping rates are used, but with a weight surcharge.<br><br>This field will be returned if package weight is set for the inventory item.
      * @param Weight|null $value Value to set for the weight property.
     */
     public function setWeight(?Weight $value): void {

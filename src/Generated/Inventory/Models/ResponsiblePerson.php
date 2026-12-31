@@ -77,7 +77,7 @@ class ResponsiblePerson implements AdditionalDataHolder, Parsable
     private ?string $postalCode = null;
     
     /**
-     * @var string|null $stateOrProvince The state of province of the Responsible Person's street address.<br><br><b>Maximum length</b>: 64 characters
+     * @var string|null $stateOrProvince The state or province of the Responsible Person's street address.<br><br><b>Maximum length</b>: 64 characters
     */
     private ?string $stateOrProvince = null;
     
@@ -204,7 +204,7 @@ class ResponsiblePerson implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the stateOrProvince property value. The state of province of the Responsible Person's street address.<br><br><b>Maximum length</b>: 64 characters
+     * Gets the stateOrProvince property value. The state or province of the Responsible Person's street address.<br><br><b>Maximum length</b>: 64 characters
      * @return string|null
     */
     public function getStateOrProvince(): ?string {
@@ -319,7 +319,7 @@ class ResponsiblePerson implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the stateOrProvince property value. The state of province of the Responsible Person's street address.<br><br><b>Maximum length</b>: 64 characters
+     * Sets the stateOrProvince property value. The state or province of the Responsible Person's street address.<br><br><b>Maximum length</b>: 64 characters
      * @param string|null $value Value to set for the stateOrProvince property.
     */
     public function setStateOrProvince(?string $value): void {

@@ -32,7 +32,7 @@ class MigrateListing implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $listingId The unique identifier of the eBay listing to migrate to the new Inventory model. In the Trading API, this field is known as the <strong>ItemID</strong>.<br><br>Up to five unique eBay listings may be specified here in separate <strong>listingId</strong> fields. The seller should make sure that each of these listings meet the requirements that are stated at the top of this Call Reference page.
+     * @var string|null $listingId The unique identifier of the eBay listing to migrate to the new Inventory model. In the Trading API, this field is known as the <strong>ItemID</strong>.<br><br>Up to five unique eBay listings may be specified here in separate <strong>listingId</strong> fields. The seller should make sure that each of these listings meets the requirements that are stated at the top of this Call Reference page.
     */
     private ?string $listingId = null;
     
@@ -72,7 +72,7 @@ class MigrateListing implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the listingId property value. The unique identifier of the eBay listing to migrate to the new Inventory model. In the Trading API, this field is known as the <strong>ItemID</strong>.<br><br>Up to five unique eBay listings may be specified here in separate <strong>listingId</strong> fields. The seller should make sure that each of these listings meet the requirements that are stated at the top of this Call Reference page.
+     * Gets the listingId property value. The unique identifier of the eBay listing to migrate to the new Inventory model. In the Trading API, this field is known as the <strong>ItemID</strong>.<br><br>Up to five unique eBay listings may be specified here in separate <strong>listingId</strong> fields. The seller should make sure that each of these listings meets the requirements that are stated at the top of this Call Reference page.
      * @return string|null
     */
     public function getListingId(): ?string {
@@ -97,7 +97,7 @@ class MigrateListing implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the listingId property value. The unique identifier of the eBay listing to migrate to the new Inventory model. In the Trading API, this field is known as the <strong>ItemID</strong>.<br><br>Up to five unique eBay listings may be specified here in separate <strong>listingId</strong> fields. The seller should make sure that each of these listings meet the requirements that are stated at the top of this Call Reference page.
+     * Sets the listingId property value. The unique identifier of the eBay listing to migrate to the new Inventory model. In the Trading API, this field is known as the <strong>ItemID</strong>.<br><br>Up to five unique eBay listings may be specified here in separate <strong>listingId</strong> fields. The seller should make sure that each of these listings meets the requirements that are stated at the top of this Call Reference page.
      * @param string|null $value Value to set for the listingId property.
     */
     public function setListingId(?string $value): void {

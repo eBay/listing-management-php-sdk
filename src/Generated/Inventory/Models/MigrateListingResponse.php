@@ -42,7 +42,7 @@ class MigrateListingResponse implements AdditionalDataHolder, Parsable
     private ?string $inventoryItemGroupKey = null;
     
     /**
-     * @var array<InventoryItemListing>|null $inventoryItems This container exists of an array of SKU values and offer IDs. For single-variation listings, this will only be one SKU value and one offer ID (if listing was successfully migrated), but multiple SKU values and offer IDs will be returned for multiple-variation listings.
+     * @var array<InventoryItemListing>|null $inventoryItems This container consists of an array of SKU values and offer IDs. For single-variation listings, this will only be one SKU value and one offer ID (if listing was successfully migrated), but multiple SKU values and offer IDs will be returned for multiple-variation listings.
     */
     private ?array $inventoryItems = null;
     
@@ -52,12 +52,12 @@ class MigrateListingResponse implements AdditionalDataHolder, Parsable
     private ?string $listingId = null;
     
     /**
-     * @var MarketplaceEnum|null $marketplaceId This is the unique identifier of the eBay Marketplace where the listing resides. The value fo the eBay US site will be <code>EBAY_US</code>.
+     * @var MarketplaceEnum|null $marketplaceId This is the unique identifier of the eBay Marketplace where the listing resides. The value for the eBay US site will be <code>EBAY_US</code>.
     */
     private ?MarketplaceEnum $marketplaceId = null;
     
     /**
-     * @var int|null $statusCode This field is returned for each listing that the seller attempted to migrate. See the <strong>HTTP status codes</strong> table to see which each status code indicates.
+     * @var int|null $statusCode This field is returned for each listing that the seller attempted to migrate. See the <strong>HTTP status codes</strong> table to see what each status code indicates.
     */
     private ?int $statusCode = null;
     
@@ -124,7 +124,7 @@ class MigrateListingResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the inventoryItems property value. This container exists of an array of SKU values and offer IDs. For single-variation listings, this will only be one SKU value and one offer ID (if listing was successfully migrated), but multiple SKU values and offer IDs will be returned for multiple-variation listings.
+     * Gets the inventoryItems property value. This container consists of an array of SKU values and offer IDs. For single-variation listings, this will only be one SKU value and one offer ID (if listing was successfully migrated), but multiple SKU values and offer IDs will be returned for multiple-variation listings.
      * @return array<InventoryItemListing>|null
     */
     public function getInventoryItems(): ?array {
@@ -140,7 +140,7 @@ class MigrateListingResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the marketplaceId property value. This is the unique identifier of the eBay Marketplace where the listing resides. The value fo the eBay US site will be <code>EBAY_US</code>.
+     * Gets the marketplaceId property value. This is the unique identifier of the eBay Marketplace where the listing resides. The value for the eBay US site will be <code>EBAY_US</code>.
      * @return MarketplaceEnum|null
     */
     public function getMarketplaceId(): ?MarketplaceEnum {
@@ -148,7 +148,7 @@ class MigrateListingResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the statusCode property value. This field is returned for each listing that the seller attempted to migrate. See the <strong>HTTP status codes</strong> table to see which each status code indicates.
+     * Gets the statusCode property value. This field is returned for each listing that the seller attempted to migrate. See the <strong>HTTP status codes</strong> table to see what each status code indicates.
      * @return int|null
     */
     public function getStatusCode(): ?int {
@@ -203,7 +203,7 @@ class MigrateListingResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the inventoryItems property value. This container exists of an array of SKU values and offer IDs. For single-variation listings, this will only be one SKU value and one offer ID (if listing was successfully migrated), but multiple SKU values and offer IDs will be returned for multiple-variation listings.
+     * Sets the inventoryItems property value. This container consists of an array of SKU values and offer IDs. For single-variation listings, this will only be one SKU value and one offer ID (if listing was successfully migrated), but multiple SKU values and offer IDs will be returned for multiple-variation listings.
      * @param array<InventoryItemListing>|null $value Value to set for the inventoryItems property.
     */
     public function setInventoryItems(?array $value): void {
@@ -219,7 +219,7 @@ class MigrateListingResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the marketplaceId property value. This is the unique identifier of the eBay Marketplace where the listing resides. The value fo the eBay US site will be <code>EBAY_US</code>.
+     * Sets the marketplaceId property value. This is the unique identifier of the eBay Marketplace where the listing resides. The value for the eBay US site will be <code>EBAY_US</code>.
      * @param MarketplaceEnum|null $value Value to set for the marketplaceId property.
     */
     public function setMarketplaceId(?MarketplaceEnum $value): void {
@@ -227,7 +227,7 @@ class MigrateListingResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the statusCode property value. This field is returned for each listing that the seller attempted to migrate. See the <strong>HTTP status codes</strong> table to see which each status code indicates.
+     * Sets the statusCode property value. This field is returned for each listing that the seller attempted to migrate. See the <strong>HTTP status codes</strong> table to see what each status code indicates.
      * @param int|null $value Value to set for the statusCode property.
     */
     public function setStatusCode(?int $value): void {

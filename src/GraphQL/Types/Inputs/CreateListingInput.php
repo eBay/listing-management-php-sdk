@@ -26,6 +26,7 @@ readonly class CreateListingInput
         public CreateListingTermsInput $listingTerms,
         public string $marketplace,
         public CreateListingProductInput $product,
+        public ?bool $inventoryTrackingBySku = null,
         public ?CreateListingVariationsInput $listingVariations = null,
         public ?ListingOptionsInput $options = null,
         public ?string $sku = null,
@@ -36,6 +37,7 @@ readonly class CreateListingInput
     {
         return new self(
             idempotencyKey: $data['idempotencyKey'],
+            inventoryTrackingBySku: $data['inventoryTrackingBySku'] ?? null,
             listingItems: CreateListingItemsInput::fromArray($data['listingItems']),
             listingTerms: CreateListingTermsInput::fromArray($data['listingTerms']),
             listingVariations: isset($data['listingVariations']) ? CreateListingVariationsInput::fromArray($data['listingVariations']) : null,
@@ -52,6 +54,7 @@ readonly class CreateListingInput
         return array_filter(
             [
                 'idempotencyKey' => $this->idempotencyKey,
+                'inventoryTrackingBySku' => $this->inventoryTrackingBySku,
                 'listingItems' => (object)$this->listingItems->toArray(),
                 'listingTerms' => (object)$this->listingTerms->toArray(),
                 'listingVariations' => $this->listingVariations !== null ? (object)$this->listingVariations->toArray() : null,

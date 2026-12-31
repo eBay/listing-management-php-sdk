@@ -57,7 +57,7 @@ class InventoryTaskCollection implements AdditionalDataHolder, Parsable
     private ?string $prev = null;
     
     /**
-     * @var array<InventoryTask>|null $tasks An array of the inventory tasks on this page. The tasks are sorted by creation date.<br /><br /><span class="tablenote"><strong>Note:</strong> An empty array is returned if the filter criteria excludes all tasks.</span>
+     * @var array<InventoryTask>|null $tasks An array of the inventory tasks on this page. The tasks are sorted by creation date.<br /><br /><span class="tablenote"><strong>Note:</strong> An empty array is returned if the filter criteria exclude all tasks.</span>
     */
     private ?array $tasks = null;
     
@@ -148,7 +148,7 @@ class InventoryTaskCollection implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the tasks property value. An array of the inventory tasks on this page. The tasks are sorted by creation date.<br /><br /><span class="tablenote"><strong>Note:</strong> An empty array is returned if the filter criteria excludes all tasks.</span>
+     * Gets the tasks property value. An array of the inventory tasks on this page. The tasks are sorted by creation date.<br /><br /><span class="tablenote"><strong>Note:</strong> An empty array is returned if the filter criteria exclude all tasks.</span>
      * @return array<InventoryTask>|null
     */
     public function getTasks(): ?array {
@@ -227,7 +227,7 @@ class InventoryTaskCollection implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the tasks property value. An array of the inventory tasks on this page. The tasks are sorted by creation date.<br /><br /><span class="tablenote"><strong>Note:</strong> An empty array is returned if the filter criteria excludes all tasks.</span>
+     * Sets the tasks property value. An array of the inventory tasks on this page. The tasks are sorted by creation date.<br /><br /><span class="tablenote"><strong>Note:</strong> An empty array is returned if the filter criteria exclude all tasks.</span>
      * @param array<InventoryTask>|null $value Value to set for the tasks property.
     */
     public function setTasks(?array $value): void {

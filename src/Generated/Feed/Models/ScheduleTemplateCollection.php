@@ -57,7 +57,7 @@ class ScheduleTemplateCollection implements AdditionalDataHolder, Parsable
     private ?string $prev = null;
     
     /**
-     * @var array<ScheduleTemplateResponse>|null $scheduleTemplates An array of the schedule templates on this page. An empty array is returned if the filter criteria excludes all tasks.
+     * @var array<ScheduleTemplateResponse>|null $scheduleTemplates An array of the schedule templates on this page. An empty array is returned if the filter criteria exclude all tasks.
     */
     private ?array $scheduleTemplates = null;
     
@@ -148,7 +148,7 @@ class ScheduleTemplateCollection implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the scheduleTemplates property value. An array of the schedule templates on this page. An empty array is returned if the filter criteria excludes all tasks.
+     * Gets the scheduleTemplates property value. An array of the schedule templates on this page. An empty array is returned if the filter criteria exclude all tasks.
      * @return array<ScheduleTemplateResponse>|null
     */
     public function getScheduleTemplates(): ?array {
@@ -227,7 +227,7 @@ class ScheduleTemplateCollection implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the scheduleTemplates property value. An array of the schedule templates on this page. An empty array is returned if the filter criteria excludes all tasks.
+     * Sets the scheduleTemplates property value. An array of the schedule templates on this page. An empty array is returned if the filter criteria exclude all tasks.
      * @param array<ScheduleTemplateResponse>|null $value Value to set for the scheduleTemplates property.
     */
     public function setScheduleTemplates(?array $value): void {

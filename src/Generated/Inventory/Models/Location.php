@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * A complex type that is used to provide the physical address of a location, and it geo-coordinates.
+ * A complex type that is used to provide the physical address of a location, and its geo-coordinates.
 */
 class Location implements AdditionalDataHolder, Parsable 
 {

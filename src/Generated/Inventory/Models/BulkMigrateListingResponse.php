@@ -32,7 +32,7 @@ class BulkMigrateListingResponse implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var array<MigrateListingResponse>|null $responses This is the base container of the response payload of the <strong>bulkMigrateListings</strong> call. The results of each attempted listing migration is captured under this container.
+     * @var array<MigrateListingResponse>|null $responses This is the base container of the response payload of the <strong>bulkMigrateListings</strong> call. The results of each attempted listing migration are captured under this container.
     */
     private ?array $responses = null;
     
@@ -72,7 +72,7 @@ class BulkMigrateListingResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the responses property value. This is the base container of the response payload of the <strong>bulkMigrateListings</strong> call. The results of each attempted listing migration is captured under this container.
+     * Gets the responses property value. This is the base container of the response payload of the <strong>bulkMigrateListings</strong> call. The results of each attempted listing migration are captured under this container.
      * @return array<MigrateListingResponse>|null
     */
     public function getResponses(): ?array {
@@ -97,7 +97,7 @@ class BulkMigrateListingResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the responses property value. This is the base container of the response payload of the <strong>bulkMigrateListings</strong> call. The results of each attempted listing migration is captured under this container.
+     * Sets the responses property value. This is the base container of the response payload of the <strong>bulkMigrateListings</strong> call. The results of each attempted listing migration are captured under this container.
      * @param array<MigrateListingResponse>|null $value Value to set for the responses property.
     */
     public function setResponses(?array $value): void {

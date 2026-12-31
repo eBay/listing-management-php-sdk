@@ -34,7 +34,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $category Identifies the type of erro.
+     * @var string|null $category Identifies the type of error.
     */
     private ?string $category = null;
     
@@ -69,7 +69,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     private ?array $outputRefIds = null;
     
     /**
-     * @var array<ErrorParameter>|null $parameters An array of name/value pairs that describe details the error condition. These are useful when multiple errors are returned.
+     * @var array<ErrorParameter>|null $parameters An array of name/value pairs that describe details of the error condition. These are useful when multiple errors are returned.
     */
     private ?array $parameters = null;
     
@@ -111,7 +111,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the category property value. Identifies the type of erro.
+     * Gets the category property value. Identifies the type of error.
      * @return string|null
     */
     public function getCategory(): ?string {
@@ -192,7 +192,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the parameters property value. An array of name/value pairs that describe details the error condition. These are useful when multiple errors are returned.
+     * Gets the parameters property value. An array of name/value pairs that describe details of the error condition. These are useful when multiple errors are returned.
      * @return array<ErrorParameter>|null
     */
     public function getParameters(): ?array {
@@ -241,7 +241,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the category property value. Identifies the type of erro.
+     * Sets the category property value. Identifies the type of error.
      * @param string|null $value Value to set for the category property.
     */
     public function setCategory(?string $value): void {
@@ -297,7 +297,7 @@ class Error extends ApiException implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the parameters property value. An array of name/value pairs that describe details the error condition. These are useful when multiple errors are returned.
+     * Sets the parameters property value. An array of name/value pairs that describe details of the error condition. These are useful when multiple errors are returned.
      * @param array<ErrorParameter>|null $value Value to set for the parameters property.
     */
     public function setParameters(?array $value): void {

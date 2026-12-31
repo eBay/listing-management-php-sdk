@@ -57,7 +57,7 @@ class OrderTaskCollection implements AdditionalDataHolder, Parsable
     private ?string $prev = null;
     
     /**
-     * @var array<OrderTask>|null $tasks An array of the order tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria excludes all tasks.
+     * @var array<OrderTask>|null $tasks An array of the order tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria exclude all tasks.
     */
     private ?array $tasks = null;
     
@@ -148,7 +148,7 @@ class OrderTaskCollection implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the tasks property value. An array of the order tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria excludes all tasks.
+     * Gets the tasks property value. An array of the order tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria exclude all tasks.
      * @return array<OrderTask>|null
     */
     public function getTasks(): ?array {
@@ -227,7 +227,7 @@ class OrderTaskCollection implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the tasks property value. An array of the order tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria excludes all tasks.
+     * Sets the tasks property value. An array of the order tasks on this page. The tasks are sorted by creation date. An empty array is returned if the filter criteria exclude all tasks.
      * @param array<OrderTask>|null $value Value to set for the tasks property.
     */
     public function setTasks(?array $value): void {

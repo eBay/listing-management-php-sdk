@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type is used by the <b>createInventoryLocation</b> call to provide an full or partial address of an inventory location.
+ * This type is used by the <b>createInventoryLocation</b> call to provide a full or partial address of an inventory location.
 */
 class LocationDetails implements AdditionalDataHolder, Parsable 
 {

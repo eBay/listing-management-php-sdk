@@ -47,7 +47,7 @@ class Address implements AdditionalDataHolder, Parsable
     private ?string $city = null;
     
     /**
-     * @var CountryCodeEnum|null $country The country in which the address resides, represented as two-letter <a href="https://www.iso.org/iso-3166-country-codes.html " title="https://www.iso.org " target="_blank">ISO 3166</a> country code. For example, <code>US</code> represents the United States, and <code>DE</code> represents Germany.
+     * @var CountryCodeEnum|null $country The country in which the address resides, represented as a two-letter <a href="https://www.iso.org/iso-3166-country-codes.html " title="https://www.iso.org " target="_blank">ISO 3166</a> country code. For example, <code>US</code> represents the United States, and <code>DE</code> represents Germany.
     */
     private ?CountryCodeEnum $country = null;
     
@@ -57,7 +57,7 @@ class Address implements AdditionalDataHolder, Parsable
     private ?string $county = null;
     
     /**
-     * @var string|null $postalCode The postal/zip code of the address. eBay also uses postal codes (origin and destination) to estimate shipping costs when the seller uses calculated shipping. This field is required for fulfillment center locations. <br><br>For warehouse locations, this field is conditionally required if a <strong>city</strong> and <strong>stateOrProvince</strong> pair is not provided.<br><br><span class="tablenote"> <strong>Note:</strong> For warehouse locations, <strong>city</strong> and <strong>stateOrProvince</strong> pair can be used instead of a <strong>postalCode</strong> value, and then the postal code is just derived from the city and state/province.</span><br>This field is returned if defined for an inventory location. <br><br><b>Maximum length</b>: 16
+     * @var string|null $postalCode The postal/zip code of the address. eBay also uses postal codes (origin and destination) to estimate shipping costs when the seller uses calculated shipping. This field is required for fulfillment center locations. <br><br>For warehouse locations, this field is conditionally required if a <strong>city</strong> and <strong>stateOrProvince</strong> pair is not provided.<br><br><span class="tablenote"> <strong>Note:</strong> For warehouse locations, the <strong>city</strong> and <strong>stateOrProvince</strong> pair can be used instead of a <strong>postalCode</strong> value, and then the postal code is just derived from the city and state/province.</span><br>This field is returned if defined for an inventory location. <br><br><b>Maximum length</b>: 16
     */
     private ?string $postalCode = null;
     
@@ -115,7 +115,7 @@ class Address implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the country property value. The country in which the address resides, represented as two-letter <a href="https://www.iso.org/iso-3166-country-codes.html " title="https://www.iso.org " target="_blank">ISO 3166</a> country code. For example, <code>US</code> represents the United States, and <code>DE</code> represents Germany.
+     * Gets the country property value. The country in which the address resides, represented as a two-letter <a href="https://www.iso.org/iso-3166-country-codes.html " title="https://www.iso.org " target="_blank">ISO 3166</a> country code. For example, <code>US</code> represents the United States, and <code>DE</code> represents Germany.
      * @return CountryCodeEnum|null
     */
     public function getCountry(): ?CountryCodeEnum {
@@ -148,7 +148,7 @@ class Address implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the postalCode property value. The postal/zip code of the address. eBay also uses postal codes (origin and destination) to estimate shipping costs when the seller uses calculated shipping. This field is required for fulfillment center locations. <br><br>For warehouse locations, this field is conditionally required if a <strong>city</strong> and <strong>stateOrProvince</strong> pair is not provided.<br><br><span class="tablenote"> <strong>Note:</strong> For warehouse locations, <strong>city</strong> and <strong>stateOrProvince</strong> pair can be used instead of a <strong>postalCode</strong> value, and then the postal code is just derived from the city and state/province.</span><br>This field is returned if defined for an inventory location. <br><br><b>Maximum length</b>: 16
+     * Gets the postalCode property value. The postal/zip code of the address. eBay also uses postal codes (origin and destination) to estimate shipping costs when the seller uses calculated shipping. This field is required for fulfillment center locations. <br><br>For warehouse locations, this field is conditionally required if a <strong>city</strong> and <strong>stateOrProvince</strong> pair is not provided.<br><br><span class="tablenote"> <strong>Note:</strong> For warehouse locations, the <strong>city</strong> and <strong>stateOrProvince</strong> pair can be used instead of a <strong>postalCode</strong> value, and then the postal code is just derived from the city and state/province.</span><br>This field is returned if defined for an inventory location. <br><br><b>Maximum length</b>: 16
      * @return string|null
     */
     public function getPostalCode(): ?string {
@@ -211,7 +211,7 @@ class Address implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the country property value. The country in which the address resides, represented as two-letter <a href="https://www.iso.org/iso-3166-country-codes.html " title="https://www.iso.org " target="_blank">ISO 3166</a> country code. For example, <code>US</code> represents the United States, and <code>DE</code> represents Germany.
+     * Sets the country property value. The country in which the address resides, represented as a two-letter <a href="https://www.iso.org/iso-3166-country-codes.html " title="https://www.iso.org " target="_blank">ISO 3166</a> country code. For example, <code>US</code> represents the United States, and <code>DE</code> represents Germany.
      * @param CountryCodeEnum|null $value Value to set for the country property.
     */
     public function setCountry(?CountryCodeEnum $value): void {
@@ -227,7 +227,7 @@ class Address implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the postalCode property value. The postal/zip code of the address. eBay also uses postal codes (origin and destination) to estimate shipping costs when the seller uses calculated shipping. This field is required for fulfillment center locations. <br><br>For warehouse locations, this field is conditionally required if a <strong>city</strong> and <strong>stateOrProvince</strong> pair is not provided.<br><br><span class="tablenote"> <strong>Note:</strong> For warehouse locations, <strong>city</strong> and <strong>stateOrProvince</strong> pair can be used instead of a <strong>postalCode</strong> value, and then the postal code is just derived from the city and state/province.</span><br>This field is returned if defined for an inventory location. <br><br><b>Maximum length</b>: 16
+     * Sets the postalCode property value. The postal/zip code of the address. eBay also uses postal codes (origin and destination) to estimate shipping costs when the seller uses calculated shipping. This field is required for fulfillment center locations. <br><br>For warehouse locations, this field is conditionally required if a <strong>city</strong> and <strong>stateOrProvince</strong> pair is not provided.<br><br><span class="tablenote"> <strong>Note:</strong> For warehouse locations, the <strong>city</strong> and <strong>stateOrProvince</strong> pair can be used instead of a <strong>postalCode</strong> value, and then the postal code is just derived from the city and state/province.</span><br>This field is returned if defined for an inventory location. <br><br><b>Maximum length</b>: 16
      * @param string|null $value Value to set for the postalCode property.
     */
     public function setPostalCode(?string $value): void {

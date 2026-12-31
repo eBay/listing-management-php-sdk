@@ -58,7 +58,7 @@ class EbayOfferDetailsWithAll implements AdditionalDataHolder, Parsable
     private ?FormatTypeEnum $format = null;
     
     /**
-     * @var bool|null $hideBuyerDetails This field is returned as <code>true</code> if the private listing feature has been enabled for the offer. Sellers may want to use this feature when they believe that a listing's potential bidders/buyers would not want their obfuscated user IDs (and feedback scores) exposed to other users. <br><br>This field is always returned even if not explicitly set in the offer. It defaults to <code>false</code>, so will get returned as <code>false</code> if seller does not set this feature with a 'Create' or 'Update' offer method.
+     * @var bool|null $hideBuyerDetails This field is returned as <code>true</code> if the private listing feature has been enabled for the offer. Sellers may want to use this feature when they believe that a listing's potential bidders/buyers would not want their obfuscated user IDs (and feedback scores) exposed to other users. <br><br>This field is always returned even if not explicitly set in the offer. It defaults to <code>false</code>, so will get returned as <code>false</code> if the seller does not set this feature with a 'Create' or 'Update' offer method.
     */
     private ?bool $hideBuyerDetails = null;
     
@@ -93,7 +93,7 @@ class EbayOfferDetailsWithAll implements AdditionalDataHolder, Parsable
     private ?string $listingStartDate = null;
     
     /**
-     * @var int|null $lotSize This field is only applicable and returned if the listing is a lot listing. A lot listing is a listing that has multiple quantity of the same product. An example would be a set of four identical car tires. The integer value in this field is the number of identical items being sold through the lot listing.
+     * @var int|null $lotSize This field is only applicable and returned if the listing is a lot listing. A lot listing is a listing that has multiple quantities of the same product. An example would be a set of four identical car tires. The integer value in this field is the number of identical items being sold through the lot listing.
     */
     private ?int $lotSize = null;
     
@@ -118,7 +118,7 @@ class EbayOfferDetailsWithAll implements AdditionalDataHolder, Parsable
     private ?PricingSummary $pricingSummary = null;
     
     /**
-     * @var int|null $quantityLimitPerBuyer This field is only applicable and set if the seller wishes to set a restriction on the purchase quantity of an inventory item per seller. If this field is set by the seller for the offer, then each distinct buyer may purchase up to, but not exceed the quantity in this field. So, if this field's value is <code>5</code>, each buyer may purchase a quantity of the inventory item between one and five, and the purchases can occur in one multiple-quantity purchase, or over multiple transactions. If a buyer attempts to purchase one or more of these products, and the cumulative quantity will take the buyer beyond the quantity limit, that buyer will be blocked from that purchase.<br>
+     * @var int|null $quantityLimitPerBuyer This field is only applicable and set if the seller wishes to set a restriction on the purchase quantity of an inventory item per buyer. If this field is set by the seller for the offer, then each distinct buyer may purchase up to, but not exceeding the quantity in this field. So, if this field's value is <code>5</code>, each buyer may purchase a quantity of the inventory item between one and five, and the purchases can occur in one multiple-quantity purchase, or over multiple transactions. If a buyer attempts to purchase one or more of these products, and the cumulative quantity will take the buyer beyond the quantity limit, that buyer will be blocked from that purchase.<br>
     */
     private ?int $quantityLimitPerBuyer = null;
     
@@ -258,7 +258,7 @@ class EbayOfferDetailsWithAll implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the hideBuyerDetails property value. This field is returned as <code>true</code> if the private listing feature has been enabled for the offer. Sellers may want to use this feature when they believe that a listing's potential bidders/buyers would not want their obfuscated user IDs (and feedback scores) exposed to other users. <br><br>This field is always returned even if not explicitly set in the offer. It defaults to <code>false</code>, so will get returned as <code>false</code> if seller does not set this feature with a 'Create' or 'Update' offer method.
+     * Gets the hideBuyerDetails property value. This field is returned as <code>true</code> if the private listing feature has been enabled for the offer. Sellers may want to use this feature when they believe that a listing's potential bidders/buyers would not want their obfuscated user IDs (and feedback scores) exposed to other users. <br><br>This field is always returned even if not explicitly set in the offer. It defaults to <code>false</code>, so will get returned as <code>false</code> if the seller does not set this feature with a 'Create' or 'Update' offer method.
      * @return bool|null
     */
     public function getHideBuyerDetails(): ?bool {
@@ -314,7 +314,7 @@ class EbayOfferDetailsWithAll implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the lotSize property value. This field is only applicable and returned if the listing is a lot listing. A lot listing is a listing that has multiple quantity of the same product. An example would be a set of four identical car tires. The integer value in this field is the number of identical items being sold through the lot listing.
+     * Gets the lotSize property value. This field is only applicable and returned if the listing is a lot listing. A lot listing is a listing that has multiple quantities of the same product. An example would be a set of four identical car tires. The integer value in this field is the number of identical items being sold through the lot listing.
      * @return int|null
     */
     public function getLotSize(): ?int {
@@ -354,7 +354,7 @@ class EbayOfferDetailsWithAll implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the quantityLimitPerBuyer property value. This field is only applicable and set if the seller wishes to set a restriction on the purchase quantity of an inventory item per seller. If this field is set by the seller for the offer, then each distinct buyer may purchase up to, but not exceed the quantity in this field. So, if this field's value is <code>5</code>, each buyer may purchase a quantity of the inventory item between one and five, and the purchases can occur in one multiple-quantity purchase, or over multiple transactions. If a buyer attempts to purchase one or more of these products, and the cumulative quantity will take the buyer beyond the quantity limit, that buyer will be blocked from that purchase.<br>
+     * Gets the quantityLimitPerBuyer property value. This field is only applicable and set if the seller wishes to set a restriction on the purchase quantity of an inventory item per buyer. If this field is set by the seller for the offer, then each distinct buyer may purchase up to, but not exceeding the quantity in this field. So, if this field's value is <code>5</code>, each buyer may purchase a quantity of the inventory item between one and five, and the purchases can occur in one multiple-quantity purchase, or over multiple transactions. If a buyer attempts to purchase one or more of these products, and the cumulative quantity will take the buyer beyond the quantity limit, that buyer will be blocked from that purchase.<br>
      * @return int|null
     */
     public function getQuantityLimitPerBuyer(): ?int {
@@ -490,7 +490,7 @@ class EbayOfferDetailsWithAll implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the hideBuyerDetails property value. This field is returned as <code>true</code> if the private listing feature has been enabled for the offer. Sellers may want to use this feature when they believe that a listing's potential bidders/buyers would not want their obfuscated user IDs (and feedback scores) exposed to other users. <br><br>This field is always returned even if not explicitly set in the offer. It defaults to <code>false</code>, so will get returned as <code>false</code> if seller does not set this feature with a 'Create' or 'Update' offer method.
+     * Sets the hideBuyerDetails property value. This field is returned as <code>true</code> if the private listing feature has been enabled for the offer. Sellers may want to use this feature when they believe that a listing's potential bidders/buyers would not want their obfuscated user IDs (and feedback scores) exposed to other users. <br><br>This field is always returned even if not explicitly set in the offer. It defaults to <code>false</code>, so will get returned as <code>false</code> if the seller does not set this feature with a 'Create' or 'Update' offer method.
      * @param bool|null $value Value to set for the hideBuyerDetails property.
     */
     public function setHideBuyerDetails(?bool $value): void {
@@ -546,7 +546,7 @@ class EbayOfferDetailsWithAll implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the lotSize property value. This field is only applicable and returned if the listing is a lot listing. A lot listing is a listing that has multiple quantity of the same product. An example would be a set of four identical car tires. The integer value in this field is the number of identical items being sold through the lot listing.
+     * Sets the lotSize property value. This field is only applicable and returned if the listing is a lot listing. A lot listing is a listing that has multiple quantities of the same product. An example would be a set of four identical car tires. The integer value in this field is the number of identical items being sold through the lot listing.
      * @param int|null $value Value to set for the lotSize property.
     */
     public function setLotSize(?int $value): void {
@@ -586,7 +586,7 @@ class EbayOfferDetailsWithAll implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the quantityLimitPerBuyer property value. This field is only applicable and set if the seller wishes to set a restriction on the purchase quantity of an inventory item per seller. If this field is set by the seller for the offer, then each distinct buyer may purchase up to, but not exceed the quantity in this field. So, if this field's value is <code>5</code>, each buyer may purchase a quantity of the inventory item between one and five, and the purchases can occur in one multiple-quantity purchase, or over multiple transactions. If a buyer attempts to purchase one or more of these products, and the cumulative quantity will take the buyer beyond the quantity limit, that buyer will be blocked from that purchase.<br>
+     * Sets the quantityLimitPerBuyer property value. This field is only applicable and set if the seller wishes to set a restriction on the purchase quantity of an inventory item per buyer. If this field is set by the seller for the offer, then each distinct buyer may purchase up to, but not exceeding the quantity in this field. So, if this field's value is <code>5</code>, each buyer may purchase a quantity of the inventory item between one and five, and the purchases can occur in one multiple-quantity purchase, or over multiple transactions. If a buyer attempts to purchase one or more of these products, and the cumulative quantity will take the buyer beyond the quantity limit, that buyer will be blocked from that purchase.<br>
      * @param int|null $value Value to set for the quantityLimitPerBuyer property.
     */
     public function setQuantityLimitPerBuyer(?int $value): void {
